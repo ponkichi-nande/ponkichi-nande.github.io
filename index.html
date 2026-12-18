@@ -350,6 +350,7 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .fb,.fb *{word-break:normal;text-wrap:wrap}
 @media(min-width:1000px){ .L3.is-ch footer .wrap{max-width:1000px;padding-right:296px} }
 </style>
+<script data-goatcounter="https://ponkichi-nande.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js" onload="typeof gcCount==='function'&&gcCount()"></script>
 </head>
 <body class="L3 m-in m-pk m-cards">
 
@@ -729,7 +730,7 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 </div>
 
 <footer class="band">
-  <div class="wrap">このサイトは、応用行動分析の考え方を、子どもと関わる人向けにやさしく紹介するサイトです。イラストの人物は架空です。</div>
+  <div class="wrap">このサイトは、応用行動分析の考え方を、子どもと関わる人向けにやさしく紹介するサイトです。イラストの人物は架空です。<br><span class="tiny">どのページがどれくらい読まれたかを知るため、個人を特定しない形でアクセス数を数えています（クッキーは使いません）。</span></div>
 </footer>
 
 <div id="pop" role="tooltip" hidden></div>
@@ -850,6 +851,15 @@ function route() {
   if (h === 'mokuji') { $('mokuji').scrollIntoView(); return; }
   window.scrollTo(0, 0);
 }
+// アクセス数（GoatCounter）：章ごとに数える
+let gcLast = null;
+function gcCount() {
+  const path = '/' + (location.hash.slice(1) || '');
+  if (path === gcLast || !window.goatcounter || !window.goatcounter.count) return;
+  gcLast = path; window.goatcounter.count({ path });
+}
+addEventListener('hashchange', gcCount);
+gcCount();
 addEventListener('hashchange', route);
 
 // クイズ：まちがえたらヒント、正解か「答えを見る」で解説

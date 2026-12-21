@@ -349,6 +349,20 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 /* 12/18 クイズの解説は普通の折り返し／PCの章ページは一番下の文も本文の列にそろえる */
 .fb,.fb *{word-break:normal;text-wrap:wrap}
 @media(min-width:1000px){ .L3.is-ch footer .wrap{max-width:1000px;padding-right:296px} }
+
+/* もっと知りたい人へ：4つの理由の記事（12/21） */
+.fhead{display:flex;align-items:center;gap:16px;border-radius:16px;padding:14px 18px;margin:18px 0}
+.fhead img{width:84px;height:84px;flex:none}
+.fhead .say{display:block;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:18px}
+.fhead small{display:block;color:var(--sub);font-size:14px;margin-top:2px}
+.fhead.r2{background:light-dark(#fee6cf,#2e241d)}
+.scenes{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin:14px 0}
+.scenes div{background:var(--card);border:1px solid var(--line);border-left:5px solid light-dark(#f2b27a,#a8683a);border-radius:12px;padding:10px 14px;line-height:1.6;box-shadow:var(--shadow)}
+.scenes b{display:block;font-family:"Zen Maru Gothic",sans-serif;font-size:14px;color:var(--teal)}
+.tips{display:grid;gap:12px;margin:14px 0}
+.tips>div{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;box-shadow:var(--shadow);line-height:1.7}
+.tips .n{width:32px;height:32px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:700;font-family:"Zen Maru Gothic",sans-serif}
+.tips b{display:block;font-family:"Zen Maru Gothic",sans-serif;margin-bottom:2px}
 </style>
 <script data-goatcounter="https://ponkichi-nande.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js" onload="typeof gcCount==='function'&&gcCount()"></script>
 </head>
@@ -378,7 +392,7 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
     <div class="cards" id="cards"></div>
     <p class="howto">はじめての方は第1章からどうぞ。気になる章から読んでも大丈夫です。クイズまで終えた章にはチェックが付きます（この端末にだけ記録され、登録はいりません）。</p>
     <div class="extra"><a class="pill" href="#yougo">用語集</a></div>
-    <div class="extra morelist"><b>もっと知りたい人へ</b><a class="pill" href="#more-kiroku">記録してみよう</a><a class="pill" href="#more-rekishi">応用行動分析の成り立ち</a></div>
+    <div class="extra morelist"><b>もっと知りたい人へ</b><a class="pill" href="#more-kiroku">記録してみよう</a><a class="pill" href="#more-rekishi">応用行動分析の成り立ち</a><a class="pill" href="#more-hoshii">「ほしい」から起きる行動</a></div>
   </div>
 </main>
 
@@ -549,6 +563,7 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
       </div>
       <div class="fb" data-ans hidden><b>「感覚」が考えられます。</b>誰も反応しなくても続くので、触っている感じそのものが心地よかったり、気持ちを落ち着けたりしているのかもしれません。</div>
     </div>
+    <a class="morelink" href="#more-hoshii"><small>もっと知りたい人へ</small><b>4つの理由①「ほしい」から起きる行動</b><span>→</span></a>
     <p class="goto">→ 理由に合わせた関わり方は<a href="#ch4">第4章</a>で。</p>
   
     <div class="key"><img class="pk" src="pk-idea.webp" alt="" width="325" height="400"><div><b>ぽんきちの「この章のまとめ」</b><ul>
@@ -701,6 +716,80 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
   </div></div>
 </section>
 
+<section class="view ch more" id="v-more-hoshii" hidden>
+  <div class="band"><div class="text">
+    <a class="nb" href="#ch3">← 第3章にもどる</a>
+    <div class="ttl"><h2>「ほしい」から起きる行動</h2><small>もっと知りたい人へ　4つの理由①・約4分</small></div>
+    <img class="headimg" src="more-hoshii.webp" alt="スーパーのお菓子売り場で、お菓子を指さして座り込んで泣く男の子と、買い物かごを持ってしゃがみ、困った顔で見ているお母さん。" width="1152" height="864">
+    <p class="learn"><b>このページでわかること</b>「ほしい」が理由の行動の見分け方と、関わり方のヒント。</p>
+    <div class="fhead r2"><img src="icon-want.webp" alt="おもちゃに手を伸ばす男の子" width="300" height="300"><div><span class="say">「あれがほしい、やりたい」</span><small>物・おやつ・遊びの続き・やりたいこと</small></div></div>
+    <p>おもちゃ、おやつ、遊びの続き、やりたいこと。行動のすぐ後に「ほしいもの」が手に入ると、その行動はくり返されやすくなります。</p>
+    <p>ぽんくんが公園で泣いて座り込んだのも、「あと5分」遊べたからでした（<a href="#ch1">第1章</a>）。</p>
+
+    <h3>よくある場面</h3>
+    <div class="scenes">
+      <div><b>スーパー</b>お菓子売り場で、泣いて動かなくなる</div>
+      <div><b>保育園のお迎え</b>「まだ遊ぶ！」と帰りたがらない</div>
+      <div><b>寝る前</b>「もう1冊読んで！」と泣く</div>
+      <div><b>きょうだいと</b>おもちゃを、だまって取ってしまう</div>
+      <div><b>動画</b>止めると、怒って続けようとする</div>
+    </div>
+    <p>どれも、行動のあとに<mark>物や遊びが手に入っている</mark>かどうかが手がかりです。</p>
+
+    <h3>「ほしい」は悪いことではない</h3>
+    <p>何かをほしがる気持ちは、自然なものです。困ってしまうのは、気持ちそのものではなく、<b>伝え方</b>のほうです。</p>
+    <p>小さい子は、まだ言葉で上手に伝えられないことも多く、泣く・たたくがいちばん早い方法になっていることがあります。だからこそ、もっと楽に伝えられる方法を一緒に増やしていくことが大切です。</p>
+
+    <h3>「その後」で見てみると</h3>
+    <div class="abc">
+      <div><b>きっかけ</b>お菓子売り場を通る</div>
+      <div><b>行動</b>泣いて動かなくなる</div>
+      <div class="c"><b>その後</b>お菓子を買ってもらえた</div>
+    </div>
+    <p>「泣いたら、お菓子が手に入った」。これがくり返されると、次も泣きやすくなります（<a href="#ch2">第2章</a>）。</p>
+
+    <h3>見分けるヒント</h3>
+    <ul>
+      <li>行動のすぐ後に、物や遊び、やりたいことが手に入っている</li>
+      <li>ほしい物が目に入ったときや、楽しいことが終わるときに起きやすい</li>
+      <li>手に入ると、すっと落ち着く</li>
+    </ul>
+
+    <div class="quiz" data-quiz data-hint="泣き声が止まった「すぐ前」に、何が起きましたか？">
+      <p class="label">あなたならどう思う？</p>
+      <p class="q">夕方、テレビを消すと、ぽんくんが泣いて怒ります。お母さんがもう一度テレビをつけると、すぐに泣きやみました。いちばん考えられる理由は？</p>
+      <div class="opts">
+        <button type="button" data-ok="1">ほしい</button>
+        <button type="button" data-ok="0" data-why="お母さんの反応を求めているなら、テレビがついたあとも、お母さんに話しかけたり近づいたりしそうです。ここでは、テレビがついたとたんに落ち着いています。">注目</button>
+        <button type="button" data-ok="0" data-why="何かいやなことから離れようとしている様子はありません。泣いたあとに戻ってきたのは、楽しいテレビの時間です。">逃げたい</button>
+        <button type="button" data-ok="0" data-why="泣くこと自体が心地よいわけではなさそうです。泣きやんだのは、テレビがついたときでした。">感覚</button>
+      </div>
+      <div class="fb" data-ans hidden><b>「ほしい」がいちばん考えられます。</b>泣いたあとに、テレビの時間が戻ってきました。「泣けば続きが見られる」という経験になっている可能性があります。</div>
+    </div>
+
+    <h3>関わり方のヒント</h3>
+    <div class="tips">
+      <div><span class="n">1</span><div><b>「ちょうだい」の伝え方を教える</b>「かして」「もっと」「あと1回」など、言葉や指さし、カードで伝える方法を一緒に練習します。伝えられたら、できるだけすぐに応えます。</div></div>
+      <div><span class="n">2</span><div><b>先に見通しを伝える</b>「すべり台あと1回で帰ろうね」「タイマーが鳴ったら動画おしまい」。終わりが分かっていると、気持ちを切りかえやすくなります。</div></div>
+      <div><span class="n">3</span><div><b>泣いて手に入る、を少しずつ減らす</b>泣いている間は渡さずに待ち、落ち着いて伝えられたら応えます。最初は、いつもより激しくなることがありますが、多くの場合は一時的です。</div></div>
+      <div><span class="n">4</span><div><b>全部かなえなくてもいい</b>「今日は買わないよ。おうちのおやつ、どっちにする？」と、別の選び方を用意するのもひとつの方法です。</div></div>
+    </div>
+    <p class="goto">→ 4つの理由に合わせた関わり方は<a href="#ch4">第4章</a>にもまとめています。</p>
+
+    <details>
+      <summary>もっと詳しく：専門的な呼び方</summary>
+      <p>専門的には、「ほしい」は<b>要求</b>（または<b>獲得</b>）の機能と呼ばれます。物や活動が手に入ることで行動が増えるのは、<b>強化</b>の一つです。</p>
+      <p>泣いても手に入らなくなったときに、一時的に行動が激しくなることを<b>消去バースト</b>と呼びます。ここで手に入ると「もっと激しく泣けば手に入る」と覚えやすいので、関わる大人どうしで対応をそろえておくと安心です。</p>
+    </details>
+
+    <div class="key"><img class="pk" src="pk-idea.webp" alt="" width="325" height="400"><div><b>ぽんきちの「このページのまとめ」</b><ul>
+      <li>行動のすぐ後に、ほしい物や遊びが手に入っていないか見てみる</li>
+      <li>泣くかわりに使える「ちょうだい」の伝え方を教える</li>
+      <li>伝えられたら、すぐに応える</li>
+    </ul></div></div>
+  </div></div>
+</section>
+
 <section class="view ch" id="v-yougo" hidden>
   <div class="band"><div class="text">
     <a class="nb" href="#">← 目次へ</a>
@@ -814,7 +903,7 @@ function showPop(btn) {
 
 // 画面の切り替え
 let pendingTerm = null;
-const MORE = [{id:'more-kiroku', t:'記録してみよう'}, {id:'more-rekishi', t:'応用行動分析ってどこから来たの？'}];
+const MORE = [{id:'more-kiroku', t:'記録してみよう'}, {id:'more-rekishi', t:'応用行動分析ってどこから来たの？'}, {id:'more-hoshii', t:'「ほしい」から起きる行動'}];
 function route() {
   const h = location.hash.slice(1);
   const ci = CH.findIndex(c => c.id === h);
@@ -876,7 +965,7 @@ for (const q of document.querySelectorAll('[data-quiz]')) {
     head.textContent = right ? '○ せいかい！ ' : 'こたえ ';
     q.dataset.done = '1'; ans.hidden = false; hint.hidden = true; show.hidden = true;
     for (const b of btns) if (b.dataset.ok === '1') b.classList.add('ok');
-    const sec = q.closest('[data-ch]');
+    const sec = q.closest('[data-ch]'); if (!sec) return;
     if ([...sec.querySelectorAll('[data-quiz]')].every(x => x.dataset.done)) markDone('ch' + sec.dataset.ch);
   };
   const why = document.createElement('div'); why.className = 'fb hint why'; why.hidden = true;

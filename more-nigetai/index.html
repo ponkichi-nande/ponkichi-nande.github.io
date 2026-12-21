@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<!-- このファイルは tools/build.py で作っています。編集は src/index.html へ。 -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>片付けない・歯みがきをいやがる理由｜「逃げたい」から起きる行動｜その行動、なんで？</title>
+<meta name="description" content="片付けない、着替えや歯みがきをいやがる。理由が「逃げたい」のときの見分け方と関わり方を、イラストとクイズでやさしく紹介します。">
+<meta property="og:title" content="片付けない・歯みがきをいやがる理由｜「逃げたい」から起きる行動">
+<meta property="og:description" content="片付けない、着替えや歯みがきをいやがる。理由が「逃げたい」のときの見分け方と関わり方を、イラストとクイズでやさしく紹介します。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ponkichi-nande.github.io/more-nigetai/">
+<meta property="og:image" content="https://ponkichi-nande.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ponkichi-nande.github.io/more-nigetai/">
+<base href="/">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="claude:search" content="子どもの行動の理由を読み解く見方を、章ごとの短い記事とクイズで学べる入門サイト。応用行動分析（ABA）の考え方を、公園で泣くぽんくんとお母さんのイラストの物語で紹介する。トップの目次から好きな章を選べ、要点の箱、用語集、検索、体験コーナー、読み終わった章のチェックがある。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fffaf0,#13202a);
+--ink:light-dark(#3a3a3a,#eef3f6);
+--sub:light-dark(#4a5563,#b7c4cf);
+--sun:light-dark(#ffd23f,#2a3b47);
+--sunink:light-dark(#1d2430,#ffe58a);
+--sunsoft:light-dark(#fff6d1,#24343f);
+--teal:light-dark(#23786e,#6cc7b6);
+--tealbg:light-dark(#e6f1ec,#1a2e2a);
+--coral:light-dark(#23786e,#6cc7b6);
+--card:light-dark(#ffffff,#1a2a35);
+--line:light-dark(#e5e0d6,#2c3e4b);
+--shadow:0 2px 10px rgb(60 50 30 / .08)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.8 "Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;font-weight:800;line-height:1.25;margin:0}
+a{color:var(--teal)}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.text{max-width:700px;margin:0 auto}
+[hidden]{display:none!important}
+img{max-width:100%;height:auto;display:block}
+
+/* top */
+.hero{background:#ffd23f;color:#1d2430;color-scheme:light;padding-top:clamp(16px,3vw,40px);padding-bottom:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(12px,3vw,40px);align-items:center}
+.who{display:inline-block;font-weight:700;font-size:14px;background:var(--teal);color:#fff;border-radius:999px;padding:4px 14px;margin-bottom:16px}
+.hero h1{font-size:clamp(34px,4.6vw,56px);line-height:1.1;white-space:nowrap;letter-spacing:.02em}
+.hero p{margin:16px 0 0;font-size:17px;line-height:1.9;max-width:30em}
+.hero img{width:100%;margin-bottom:-2px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 clamp(20px,3vw,40px)}
+.cta a{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;border-radius:999px;font-weight:700;text-decoration:none}
+.cta .go1{background:var(--teal);color:#fff}
+.cta .go2{border:2px solid var(--teal);color:var(--teal);background:#fff}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero h1{white-space:normal}.hero img{max-width:520px;margin:0 auto -2px}.cta{margin-bottom:8px}}
+.tools{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-bottom:18px}
+.prog{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--sub)}
+.bar{width:140px;height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--teal);border-radius:99px;transition:width .3s}
+.search{position:relative;flex:1 1 280px;max-width:420px}
+.search input{width:100%;font:inherit;font-size:16px;min-height:46px;border:2px solid var(--line);border-radius:999px;padding:8px 18px;background:var(--bg);color:var(--ink)}
+.search input:focus{border-color:var(--teal);outline:none}
+.results{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:8px}
+.results a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.results b{color:var(--teal)}
+.results span{display:block;font-size:14px;color:var(--sub)}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+@media(max-width:980px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{position:relative;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--teal)}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.card .in{padding:10px 12px 12px}
+.card small{display:block;font-size:13px;color:var(--sub)}
+.card h3{font-size:17px;margin:2px 0 4px}
+.card p{margin:0;font-size:13.5px;line-height:1.6;color:var(--sub)}
+.done-mark{position:absolute;top:8px;right:8px;background:var(--teal);color:#fff;font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px}
+.howto{margin:22px 0 0;font-size:15px;color:var(--sub)}
+.extra{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border-radius:999px;border:2px solid var(--teal);color:var(--teal);text-decoration:none;font-weight:700;background:var(--bg)}
+.intro{background:var(--tealbg)}
+.intro h2{font-size:clamp(22px,3vw,28px);margin-bottom:10px}
+.intro p{margin:8px 0}
+
+/* chapter */
+.chbar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.chbar .wrap{display:flex;align-items:center;gap:10px;padding:8px max(5vw,16px);max-width:1240px}
+.chbar .where{flex:1;display:flex;align-items:center;gap:10px;font-size:14px;color:var(--sub)}
+.chbar .bar{flex:1;max-width:220px}
+.nb{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap}
+.nb[aria-disabled=true]{visibility:hidden}
+@media(max-width:520px){.chbar .bar{display:none}.chbar .nb{padding:6px 10px}}
+.num{font-family:"Zen Maru Gothic",sans-serif;font-weight:800;color:var(--teal);font-size:15px}
+.time{font-size:14px;color:var(--sub);margin-left:8px}
+.ch h2{font-size:clamp(28px,4vw,40px);margin:4px 0 18px}
+.ch h3{font-size:20px;margin:30px 0 8px}
+.ch p{margin:12px 0}
+.headimg{border-radius:18px;margin:0 0 18px}
+.headimg.narrow{max-width:380px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 18px}
+.pair figure{margin:0}
+.pair img{border-radius:16px}
+.pair figcaption{font-size:14px;color:var(--sub);margin-top:4px;text-align:center}
+@media(max-width:520px){.pair{grid-template-columns:minmax(0,1fr)}}
+.key{background:var(--tealbg);border-radius:16px;padding:16px 20px;margin:0 0 22px}
+.key b{font-family:"Zen Maru Gothic",sans-serif;color:var(--teal)}
+.key ul{margin:6px 0 0;padding-left:1.2em}
+.key li{margin:2px 0}
+.scene{border:2px solid var(--ink);border-radius:14px;padding:14px 18px;margin:18px 0}
+.scene .tag{font-size:13px;font-weight:700;color:var(--coral)}
+.scene p{margin:4px 0 0}
+.abc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.abc div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;line-height:1.6}
+.abc b{display:block;font-family:"Zen Maru Gothic",sans-serif;font-size:15px;color:var(--teal);margin-bottom:2px}
+.abc .c b{color:var(--coral)}
+@media(max-width:560px){.abc{grid-template-columns:minmax(0,1fr)}}
+.four{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.four div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;overflow:hidden}
+.four h4{font-size:19px;color:var(--teal);margin:0 0 2px}
+.four .say{font-weight:700}
+.four p{margin:4px 0 0;font-size:15px;line-height:1.7}
+.four .ico{float:right;width:56px;height:56px;margin:0 0 4px 10px}
+@media(max-width:560px){.four{grid-template-columns:minmax(0,1fr)}}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 16px;margin:16px 0}
+summary{cursor:pointer;font-weight:700;color:var(--teal);min-height:46px;display:flex;align-items:center}
+details[open]{padding-bottom:10px}
+details p{margin:6px 0}
+.note{border-left:6px solid var(--coral);background:var(--card);padding:12px 16px;border-radius:6px;margin:20px 0}
+.note b{color:var(--coral)}
+.goto{font-size:15px}
+.term{all:unset;cursor:help;color:inherit;font-weight:700;border-bottom:2px dotted var(--teal)}
+.term:focus-visible{outline:3px solid var(--coral)}
+#pop{position:absolute;z-index:20;width:min(300px,calc(100vw - 24px));background:var(--bg);color:var(--ink);border:2px solid var(--teal);border-radius:12px;padding:10px 14px;font-size:14.5px;line-height:1.6;box-shadow:0 6px 20px rgb(0 0 0 / .15)}
+#pop b{color:var(--teal)}
+#pop a{display:inline-block;margin-top:6px;font-weight:700}
+
+/* quiz */
+.quiz{background:var(--sun);color:var(--sunink);border-radius:16px;padding:16px 20px;margin:24px 0}
+.quiz .label{font-family:"Zen Maru Gothic",sans-serif;font-size:14px;margin:0}
+.quiz .q{font-weight:700;margin:4px 0 12px}
+.opts{display:grid;gap:8px}
+.opts button{text-align:left;font-size:16px;min-height:48px;padding:10px 14px;border-radius:10px;border:2px solid var(--sunink);background:var(--bg);color:var(--ink);cursor:pointer}
+.opts button.ok{background:var(--teal);border-color:var(--teal);color:#fff}
+.opts button.ng{background:var(--coral);border-color:var(--coral);color:#fff}
+.fb{margin-top:12px;background:var(--bg);color:var(--ink);border-radius:10px;padding:12px 14px;line-height:1.7}
+.fb b{color:var(--teal)}
+.fb.hint b{color:var(--coral)}
+.fb[data-ans] b{color:var(--teal)}
+.show{margin-top:8px;background:none;border:0;color:var(--sunink);text-decoration:underline;cursor:pointer;min-height:40px;padding:0 4px;font-size:14px}
+
+/* try */
+.try{border:2px dashed var(--teal);border-radius:16px;padding:16px 20px;margin:24px 0}
+.try h3{margin:0 0 6px;color:var(--teal)}
+.choices{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.choices button{flex:1 1 220px;min-height:48px;border-radius:12px;border:2px solid var(--teal);background:var(--bg);color:var(--ink);padding:8px 14px;cursor:pointer;text-align:left}
+.choices button[aria-pressed=true]{background:var(--teal);color:#fff}
+.days{display:grid;gap:6px;margin:10px 0}
+.day{display:grid;grid-template-columns:5em minmax(0,1fr) 3.5em;align-items:center;gap:8px;font-size:14px}
+.day .track{height:18px;background:var(--line);border-radius:99px;overflow:hidden}
+.day .track i{display:block;height:100%;background:var(--coral);border-radius:99px;width:0;transition:width .5s}
+.tiny{font-size:13px;color:var(--sub)}
+@media (prefers-reduced-motion:reduce){.day .track i,.bar i,.card{transition:none}}
+
+/* chapter end */
+.sum{font-weight:700;font-size:18px;border-top:2px solid var(--line);padding-top:18px;margin-top:0}
+.share{min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 16px;cursor:pointer;font-size:14px}
+.next{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:center;text-decoration:none;color:var(--ink);background:var(--sunsoft);border:2px solid var(--sun);border-radius:18px;padding:12px;margin:22px 0 10px}
+.next img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.next small{display:block;color:var(--sub);font-size:14px}
+.next strong{font-family:"Zen Maru Gothic",sans-serif;font-size:22px}
+.next .go{display:block;color:var(--teal);font-weight:700;margin-top:4px}
+@media(max-width:480px){.next{grid-template-columns:100px minmax(0,1fr)}.next strong{font-size:18px}}
+.endnav{display:flex;justify-content:flex-start;gap:10px;flex-wrap:wrap;margin-top:10px}
+ul.links{padding-left:1.2em}
+ul.links li{margin:8px 0}
+/* glossary */
+.gl{display:grid;gap:12px;margin-top:16px}
+.gl > div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;transition:box-shadow .3s}
+.gl h3{font-size:19px;margin:0;color:var(--teal)}
+.gl p{margin:6px 0 0;font-size:15.5px}
+.gl .ex{color:var(--sub)}
+.gl .flash{border-color:var(--teal);box-shadow:0 0 0 4px var(--tealbg)}
+/* 大きい画面では全体を拡大して読みやすく */
+@media(min-width:1500px){.view,#chbar,#chend,footer{zoom:1.2}}
+@media(min-width:1900px){.view,#chbar,#chend,footer{zoom:1.4}}
+@media(min-width:2300px){.view,#chbar,#chend,footer{zoom:1.6}}
+.key{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:start}
+.key .pk{width:72px;height:auto}
+@media(max-width:420px){.key{grid-template-columns:52px minmax(0,1fr)}.key .pk{width:52px}}
+.fb.hint{display:grid;grid-template-columns:48px minmax(0,1fr);gap:10px;align-items:start}
+.fb.hint img{width:48px;height:auto}
+.guide{display:flex;gap:14px;align-items:center;margin-top:14px}
+.guide img{width:70px;height:auto;flex:none}
+footer{background:var(--sun);color:var(--sunink);font-size:14px}
+
+/* ===== レイアウト・色の決定（12/17）===== */
+.text{max-width:40em}
+h1,h2,h3,h4{font-weight:700}
+.ch h3{border-left:5px solid var(--teal);padding-left:10px;margin:40px 0 10px}
+.ch .ttl{margin:0 0 20px}
+.ch .ttl h2{color:var(--teal);margin:0 0 6px;font-size:clamp(28px,4.2vw,40px);line-height:1.25}
+.ch .ttl small{display:block;font-size:15px;color:var(--sub)}
+.ch .ttl .kw{display:block;font-size:15px;font-weight:700;color:var(--sub);margin:0 0 4px;word-break:auto-phrase}
+.key,.quiz,.try,.abc,.four,.zzs,details,.note,.pair{margin-top:36px;margin-bottom:36px}
+.card,.abc div,.four>div,.gl>div,details,.quiz,.next,.results a{border:1px solid var(--line);box-shadow:var(--shadow)}
+.card{border-width:1px}
+.card:hover{box-shadow:0 6px 18px rgb(60 50 30 / .14)}
+mark{background:linear-gradient(transparent 60%,#fbe28a 60%);color:inherit;padding:0 1px}
+/* ABC：左に絵・右に文字 */
+.zz{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;align-items:center;margin:0 0 14px}
+.zz img{width:110px;aspect-ratio:390/515;object-fit:cover;border-radius:12px;box-shadow:var(--shadow)}
+.zz p{margin:0;line-height:1.7}
+.zz b{display:block;color:var(--teal);font-family:"Zen Maru Gothic",sans-serif;font-size:17px}
+.zz.c b{color:var(--coral)}
+/* 4つの理由：アイコンを見出しの左・淡い色 */
+.four>div{border-radius:16px}
+.four .hd{background:none!important;border:0!important;padding:0!important;box-shadow:none!important;border-radius:0;display:flex;align-items:center;gap:10px;margin-bottom:4px}
+.four .hd img{width:52px;height:52px;flex:none}
+.four .hd h4{margin:0}
+.four .r1{background:light-dark(#fff4d6,#2b2a1f)}.four .r2{background:light-dark(#fee6cf,#2e241d)}.four .r3{background:light-dark(#e3f0f6,#1b2b35)}.four .r4{background:light-dark(#e5f1db,#1f2b1d)}
+/* クイズ：ティール基調、黄色は使わない。○×＋言葉 */
+.quiz{background:var(--card);color:var(--ink);border:2px solid var(--teal)}
+.quiz .label{color:var(--teal)}
+.opts button{border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.opts button:hover{border-color:var(--teal)}
+.opts button.ok::before{content:"○ ";font-weight:700}
+.opts button.ng::before{content:"× ";font-weight:700}
+.fb{background:var(--tealbg)}
+.show{color:var(--teal)}
+/* 黄色はボタンとマーカーだけ */
+.next{background:var(--card);border:1px solid var(--line)}
+.next .go{display:inline-block;background:#f4c542;color:#3a3a3a;border-radius:999px;padding:6px 18px;margin-top:8px}
+.done-mark{background:var(--teal)}
+footer{background:var(--tealbg);color:var(--ink)}
+.try h3{margin-top:0}
+.chbar{background:var(--bg)}
+.backed{position:relative;margin:0 14px 32px 0}.backed::before{content:"";position:absolute;inset:14px -14px -14px 14px;border-radius:22px;z-index:0}.backed.teal::before{background:#d3ebf0}.backed.yellow::before{background:#fdf0c2}.backed .headimg{position:relative;z-index:1;margin:0;display:block}
+/* ===== 色の統一（12/17）===== */
+.hero{background:var(--tealbg)}
+.intro{background:transparent}
+footer{background:transparent;border-top:1px solid var(--line)}
+.opts button.ng{background:#8a8f98;border-color:#8a8f98;color:#fff}
+.day .track i{background:var(--teal)}
+/* ===== 色C・PC表示・トップの動き（12/17）===== */
+.backed.teal::before{background:#d4e8df}.hero{background:var(--bg)}
+@media(min-width:1000px){
+.L3 .ch .band>.text{max-width:1000px;display:grid;grid-template-columns:minmax(0,1fr) 240px;column-gap:56px;font-size:17px}
+.L3 .ch .band>.text>*{grid-column:1}
+.L3 .ch .band>.text>.ctoc{display:block;grid-column:2;grid-row:1/span 60;align-self:start;position:sticky;top:80px}}
+.ctoc{display:none;font-size:14px;border-left:2px solid var(--line);padding:4px 0 4px 14px}
+.ctoc b{display:block;font-size:13px;color:var(--sub);margin-bottom:6px}
+.ctoc button{display:block;width:100%;text-align:left;background:none;border:0;font:inherit;color:var(--sub);padding:6px 0;cursor:pointer;line-height:1.5}
+.ctoc button:hover{color:var(--teal)}
+.ctoc button.cur{color:var(--teal);font-weight:700}
+.hero .wrap>div{position:relative}
+.hero img.pkw{margin:0;display:none;transform-origin:50% 100%}
+.m-pk .hero img.pkw{display:block;animation:sway 2.4s ease-in-out 3}
+.m-in.m-pk .hero img.pkw{animation:up .8s .45s both,sway 2.4s 1.3s ease-in-out 3}
+.m-pk .pkb:hover img.pkw{animation:sway 1.2s ease-in-out 2}
+.m-pk .guide img{cursor:pointer;transform-origin:50% 100%}
+.m-pk .guide img:hover,.m-pk .guide img.tap{animation:hop .9s ease-in-out}
+.pkb{position:absolute;right:0;bottom:10px;width:84px;height:110px;z-index:4}
+.hero .pkb img.pkw{position:static;width:84px}
+.bub{position:absolute;right:0;top:calc(100% + 10px);width:230px;background:#fff;border:2px solid var(--teal);border-radius:16px;padding:10px 14px;font-size:14px;line-height:1.6;color:var(--ink);box-shadow:0 4px 12px rgba(0,0,0,.1);opacity:0;transform:translateY(6px) scale(.96);transform-origin:90% 0;transition:opacity .25s,transform .25s;pointer-events:none;z-index:5}
+.bub::after{content:"";position:absolute;right:30px;top:-17px;border:8px solid transparent;border-bottom-color:var(--teal)}
+.bub b{color:var(--teal)}
+@media(hover:hover){.pkb:hover .bub{opacity:1;transform:none}}.pkb:focus-visible .bub,.pkb.open .bub{opacity:1;transform:none}
+.pkb:focus-visible img{outline:3px solid var(--teal);border-radius:12px}
+.hero{overflow:visible}
+@media(max-width:760px){.hero .wrap>div{display:flex;flex-direction:column}.hero .wrap>div>.cta{order:4}.pkb{position:relative;order:5;align-self:flex-end;bottom:auto;width:58px;height:76px;margin:-6px 8px -40px 0}.hero .pkb img.pkw{width:58px}.bub{width:230px}.bub::after{right:20px}.who{align-self:flex-start}}
+@keyframes hop{0%,100%{transform:none}30%{transform:translateY(-14px) rotate(-6deg)}55%{transform:translateY(0) rotate(4deg)}75%{transform:translateY(-5px)}}
+@keyframes sway{0%,100%{transform:rotate(-4deg) translateY(0)}50%{transform:rotate(4deg) translateY(-6px)}}
+.m-in .hero .who,.m-in .hero h1,.m-in .hero p,.m-in .hero .cta{animation:up .8s both}
+.m-in .hero h1{animation-delay:.15s}.m-in .hero p{animation-delay:.3s}.m-in .hero .cta{animation-delay:.45s}
+.m-in .hero img.hi{animation:up 1s .2s both}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.m-float .hero img.hi{animation:float 5s ease-in-out infinite}
+.m-in.m-float .hero img.hi{animation:up 1s .2s both,float 5s 1.2s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.m-cards .card{opacity:0;transform:translateY(40px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.3,1)}
+.m-cards .card.on{opacity:1;transform:none}
+.m-btn .cta .go1{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(35,120,110,.35)}50%{box-shadow:0 0 0 10px rgba(35,120,110,0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.m-cards .card{opacity:1;transform:none}}
+/* ===== 場面の箱・改行（12/17）===== */
+.scene{border:0;background:#f6efe2}
+h1,h2,h3,h4,.card .in p,.ttl small,.hero p,.key b,.key li{word-break:auto-phrase}
+h1,h2,h3,h4{text-wrap:balance}
+/* ぽんきちは文字と一緒に出るだけ（ゆれない）12/17 */
+.m-in.m-pk .hero img.pkw{animation:up .8s .45s both}
+.m-pk .pkb:hover img.pkw{animation:none}
+.m-cards .card{transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.3,1)}
+/* ぽんきち：カーソルを乗せると手をふる（12/17）*/
+.m-in.m-pk .hero img.pkw{animation:none}
+.m-in .hero .pkb{animation:up .8s .45s both}
+.hero .pkb img.paw{position:absolute;left:0;top:0;width:100%;margin:0;transform-origin:12.8% 46.9%}
+.pkb:hover img.paw,.pkb.wave img.paw{animation:wave .9s ease-in-out 2}
+@keyframes wave{0%,100%{transform:none}25%{transform:rotate(12deg)}75%{transform:rotate(-8deg)}}
+@media (prefers-reduced-motion:reduce){.pkb img.paw{animation:none!important}}
+.headimg.cut{border-radius:0;background:none}
+.learn{font-size:15px;color:var(--sub);border-left:4px solid var(--teal);padding:2px 0 2px 12px;margin:0 0 28px}
+.learn b{display:block;color:var(--teal);font-size:14px}
+.key{margin-top:48px}
+.morelink{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 12px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:36px 0;box-shadow:var(--shadow)}
+.morelink small{grid-column:1;color:var(--teal);font-weight:700;font-size:13px}
+.morelink b{grid-column:1}
+.morelink span{grid-column:2;grid-row:1/3;color:var(--teal);font-size:20px}
+.morelink:hover{border-color:var(--teal)}
+.kiroku{display:grid;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:20px 0;font-size:14px}
+.kiroku>div{display:grid;grid-template-columns:2.5em 1fr 1fr 1fr;border-top:1px solid var(--line)}
+.kiroku>div:first-child{border-top:0}
+.kiroku span{padding:8px 10px}
+.kiroku .hd{background:var(--tealbg);font-weight:700;color:var(--teal)}
+.morelist{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.morelist b{font-size:14px;color:var(--sub);margin-right:4px}
+.more .text>.nb{justify-self:start;width:auto;display:inline-block;margin-bottom:12px}
+/* 改行の調整（12/18）：本文も言葉の区切りで改行・1文字だけの行を防ぐ */
+p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:pretty}
+.card h3{text-wrap:wrap}
+.next strong{display:block}
+.next .go{display:inline-block;margin-top:8px}
+@media(max-width:420px){
+ .card h3{font-size:15px}
+ .key{display:block}
+ .key .pk{float:left;width:46px;margin:-4px 10px 0 0}
+ .key b{display:block;min-height:44px;padding-top:6px}
+ .key ul{clear:both;margin-top:8px}
+}
+/* はじめに：目次と左の端をそろえる（12/18） */
+.intro .text{max-width:1100px}
+.intro .text>*{max-width:40em}
+/* 章の終わり：PCでは本文の列と左端・幅をそろえる（12/18） */
+@media(min-width:1000px){
+ .L3 #chend .text{max-width:1000px}
+ .L3 #chend .text>*{max-width:calc(100% - 296px)}
+ .L3 #chend .endnav{display:flex;justify-content:flex-start}
+}
+
+/* クイズ：答えの後もほかの選択肢の解説を読める（12/18） */
+.opts button.pick{border-color:var(--ink);box-shadow:0 0 0 2px var(--ink) inset}
+.fb.why b{color:var(--ink)}
+.fb.why .whyt{margin:2px 0 0}
+.whytip{margin:8px 0 0}
+
+/* 12/18 クイズの解説は普通の折り返し／PCの章ページは一番下の文も本文の列にそろえる */
+.fb,.fb *{word-break:normal;text-wrap:wrap}
+@media(min-width:1000px){ .L3.is-ch footer .wrap{max-width:1000px;padding-right:296px} }
+
+/* もっと知りたい人へ：4つの理由の記事（12/21） */
+.fhead{display:flex;align-items:center;gap:16px;border-radius:16px;padding:14px 18px;margin:18px 0}
+.fhead img{width:84px;height:84px;flex:none}
+.fhead .say{display:block;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:18px}
+.fhead small{display:block;color:var(--sub);font-size:14px;margin-top:2px}
+.fhead.r2{background:light-dark(#fee6cf,#2e241d)}
+.fhead.r1{background:light-dark(#fff4d6,#2b2a1f)}
+.fhead.r3{background:light-dark(#e3f0f6,#1b2b35)}
+.fhead.r4{background:light-dark(#e5f1db,#1f2e1a)}
+.scenes{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin:14px 0}
+.scenes div{background:var(--card);border:1px solid var(--line);border-left:5px solid light-dark(#f2b27a,#a8683a);border-radius:12px;padding:10px 14px;line-height:1.6;box-shadow:var(--shadow)}
+.scenes b{display:block;font-family:"Zen Maru Gothic",sans-serif;font-size:14px;color:var(--teal)}
+.tips{display:grid;gap:12px;margin:14px 0}
+.tips>div{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;box-shadow:var(--shadow);line-height:1.7}
+.tips .n{width:32px;height:32px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:700;font-family:"Zen Maru Gothic",sans-serif}
+.tips b{display:block;font-family:"Zen Maru Gothic",sans-serif;margin-bottom:2px}
+
+.scenes{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.scenes div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:center}
+.scenes img{width:84px;height:84px;border-radius:12px;display:block}
+.scenes p{margin:0}
+@media(prefers-reduced-motion:no-preference){
+ .scenes.pop div{opacity:0;transform:translateY(10px);transition:opacity .9s ease,transform .9s ease}
+ .scenes.pop div.in{opacity:1;transform:none}
+}
+
+.tips>div{grid-template-columns:96px minmax(0,1fr);position:relative;align-items:start}
+.tips .tipimg{width:96px;height:96px;border-radius:12px;grid-column:1;grid-row:1}
+.tips .n{position:absolute;left:8px;top:8px;width:28px;height:28px;font-size:14px;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.tips>div>div{grid-column:2;grid-row:1}
+</style>
+<script data-goatcounter="https://ponkichi-nande.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js" onload="typeof gcCount==='function'&&gcCount()"></script>
+</head>
+<body class="L3 m-in m-pk m-cards" data-page="more-nigetai">
+
+
+<!-- ========== 第1章 ========== -->
+
+<!-- ========== 第2章 ========== -->
+
+<!-- ========== 第3章 ========== -->
+
+<!-- ========== 第4章 ========== -->
+
+<!-- ========== 第5章 ========== -->
+
+<!-- ========== 用語集 ========== -->
+
+<!-- ========== もっと知りたい人へ（別ページ） ========== -->
+
+
+
+
+<section class="view ch more" id="v-more-nigetai">
+  <div class="band"><div class="text">
+    <a class="nb" href="/ch3/">← 第3章にもどる</a>
+    <div class="ttl"><span class="kw">片付けない・歯みがきをいやがる</span><h2>「逃げたい」から起きる行動</h2><small>もっと知りたい人へ　4つの理由③・約4分</small></div>
+    <img class="headimg" src="more-nigetai.webp" alt="おもちゃが散らかった部屋で、床に寝転んで泣く男の子と、困った顔でしゃがむお母さん。" width="1152" height="864">
+    <p class="learn"><b>このページでわかること</b>「逃げたい」が理由の行動の見分け方と、関わり方のヒント。</p>
+    <div class="fhead r3"><img src="icon-escape.webp" alt="顔をおおっていやがる男の子" width="300" height="300"><div><span class="say">「いやだ、やめたい」</span><small>いやなこと・苦手なこと・むずかしいことから離れたい</small></div></div>
+    <p>片付け、着替え、歯みがき。行動のすぐ後に、いやなことが<b>なくなる</b>、<b>あとまわしになる</b>と、その行動はくり返されやすくなります。</p>
+    <p>ぽんくんが、片付けの時間に床に寝転んでいたのも、このパターンでした（<a href="/ch3/">第3章</a>）。</p>
+
+    <h3>よくある場面</h3>
+    <div class="scenes">
+      <div><img src="scene-n-katazuke.webp" alt="おもちゃの前で床に寝転ぶ男の子" width="320" height="320" loading="lazy"><p><b>片付け</b>床に寝転んで、動かなくなる</p></div>
+      <div><img src="scene-n-kigae.webp" alt="服を持ったお母さんから逃げ回る男の子" width="320" height="320" loading="lazy"><p><b>着替え</b>服を見ると、走って逃げ回る</p></div>
+      <div><img src="scene-n-hamigaki.webp" alt="歯ブラシを前に、口を両手でふさいで泣く男の子" width="320" height="320" loading="lazy"><p><b>歯みがき</b>口をぎゅっと閉じて、泣いていやがる</p></div>
+      <div><img src="scene-n-tabemono.webp" alt="苦手な野菜を前に、椅子から降りようとする男の子" width="320" height="320" loading="lazy"><p><b>苦手な食べもの</b>お皿に出ると、椅子から降りてしまう</p></div>
+      <div><img src="scene-n-oto.webp" alt="にぎやかな場所で耳をふさいで、外へ出ようとする男の子" width="320" height="320" loading="lazy"><p><b>にぎやかな場所</b>耳をふさいで、外へ出たがる</p></div>
+    </div>
+    <p>どれも、行動のあとに<mark>いやなことが終わった、先にのびた</mark>かどうかが手がかりです。</p>
+
+    <h3>「逃げたい」は悪いことではない</h3>
+    <p>いやなことから離れたい気持ちは、自分を守るための大切な力です。大人でも、苦手なことは後まわしにしたくなります。</p>
+    <p>見てほしいのは、その子にとって<b>何が</b>いやなのか、です。量が多い、むずかしい、つまらない、音や手ざわりが苦手。いやな理由が分かると、関わり方も見えてきます。</p>
+
+    <h3>「その後」で見てみると</h3>
+    <div class="zzs">
+      <div class="zz"><img src="nigetai-abc-1.webp" alt="散らかった部屋で、お母さんが「お片付けしようね」と声をかける" width="390" height="515" loading="lazy"><p><b>きっかけ</b>「お片付けしようね」と言われる</p></div>
+      <div class="zz"><img src="nigetai-abc-2.webp" alt="男の子が床に寝転んで泣いている" width="390" height="515" loading="lazy"><p><b>行動</b>床に寝転んで泣く</p></div>
+      <div class="zz c"><img src="nigetai-abc-3.webp" alt="お母さんがひとりでおもちゃを片付け、男の子は寝転んだまま" width="390" height="515" loading="lazy"><p><b>その後</b>お母さんが代わりに片付けた</p></div>
+    </div>
+    <p>ぽんくんから見ると、「寝転んだら、片付けをしなくてすんだ」。これがくり返されると、次も寝転びやすくなります。</p>
+
+    <h3>見分けるヒント</h3>
+    <ul>
+      <li>「〜しようね」と、やることを伝えた直後に起きやすい</li>
+      <li>その場から離れたり、やることが終わったりすると、すっと落ち着く</li>
+      <li>「結局やらなくてよくなった」がくり返されている</li>
+    </ul>
+
+    <div class="quiz" data-quiz data-hint="走り回ったあと、ぽんくんは何をしなくてすみましたか？">
+      <p class="label">あなたならどう思う？</p>
+      <p class="q">歯みがきの時間になると、走って逃げるぽんくん。追いかけているうちに、歯みがきなしで寝ることに。いちばん考えられる理由は？</p>
+      <div class="opts">
+        <button type="button" data-ok="0" data-why="何か物や遊びを手に入れている様子はありません。走ったあとに起きたのは、歯みがきがなくなったことです。">ほしい</button>
+        <button type="button" data-ok="0" data-why="追いかけてもらうのが楽しくて走る（注目）こともあります。ただ、この場面では最後に歯みがきがなくなっているので、まずは「逃げたい」を考えたいところです。2つが重なっていることもあります。">注目</button>
+        <button type="button" data-ok="1">逃げたい</button>
+        <button type="button" data-ok="0" data-why="走ること自体が気持ちいいなら、歯みがきの時間以外にも走りそうです。決まって歯みがきの時間に起きているので、「逃げたい」の可能性が高そうです。">感覚</button>
+      </div>
+      <div class="fb" data-ans hidden><b>「逃げたい」がいちばん考えられます。</b>走って逃げたあとに、歯みがきがなくなりました。「逃げれば、いやなことをしなくてすむ」という経験になっている可能性があります。</div>
+    </div>
+
+    <h3>関わり方のヒント</h3>
+    <div class="tips">
+      <div><span class="n">1</span><img class="tipimg" src="nigetai-tip-1.webp" alt="お母さんが指を3本立てて「3個だけ片付けよう」と伝え、男の子がうなずく" width="320" height="320" loading="lazy"><div><b>やることを、小さく・かんたんにする</b>「全部片付けて」ではなく「3個だけ」。歯みがきなら「上の歯だけ」から。できそうだと思えると、取りかかりやすくなります。</div></div>
+      <div><span class="n">2</span><img class="tipimg" src="nigetai-tip-2.webp" alt="男の子が「てつだって」と手を伸ばし、お母さんが一緒に片付ける" width="320" height="320" loading="lazy"><div><b>「手伝って」「ちょっと休けい」の伝え方を教える</b>寝転ぶかわりに、言葉やカードで伝える方法を練習します。伝えられたら、手伝ったり、少し休んだりして応えます。</div></div>
+      <div><span class="n">3</span><img class="tipimg" src="nigetai-tip-3.webp" alt="片付け終わった男の子に、お母さんが笑顔でハイタッチする" width="320" height="320" loading="lazy"><div><b>終わったら、すぐにうれしいことを</b>「ありがとう、助かった！」「終わったら絵本を読もうね」。いやなことのあとに、いいことが待っていると分かるようにします。</div></div>
+      <div><span class="n">4</span><img class="tipimg" src="nigetai-tip-4.webp" alt="男の子がブロックを1つだけ箱に入れ、お母さんが拍手している" width="320" height="320" loading="lazy"><div><b>逃げても「少しだけ」はやって終わる</b>全部でなくていいので、1個だけでも一緒にやってから終わりにします。「寝転べばなくなる」ではなく「少しやれば終わる」に変えていきます。</div></div>
+    </div>
+    <p class="goto">→ 4つの理由に合わせた関わり方は<a href="/ch4/">第4章</a>にもまとめています。</p>
+
+    <details>
+      <summary>もっと詳しく：専門的な呼び方</summary>
+      <p>専門的には、「逃げたい」は<b>逃避</b>の機能と呼ばれます。始まったいやなことから離れるのが「逃避」、始まる前に避けるのが「<b>回避</b>」です。いやなことがなくなることで行動が増えるのも、<b>強化</b>の一つです（いやなことが「なくなる」ので、負の強化と呼ばれます）。</p>
+      <p>困った行動のかわりに「手伝って」「休けい」などの伝え方を教える方法は、<b>機能的コミュニケーション訓練</b>（FCT）と呼ばれ、よく使われています。</p>
+    </details>
+
+    <div class="key"><img class="pk" src="pk-idea.webp" alt="" width="325" height="400"><div><b>ぽんきちの「このページのまとめ」</b><ul>
+      <li>行動のすぐ後に、いやなことがなくなっていないか見てみる</li>
+      <li>その子にとって「何が」いやなのかを考える</li>
+      <li>やることを小さくして、できたらすぐにうれしいことを</li>
+    </ul></div></div>
+  </div></div>
+</section>
+
+
+
+<!-- 章の上のバー（章ページで表示） -->
+<div class="chbar" id="chbar" hidden>
+  <div class="wrap">
+    <a class="nb" id="prevTop" href="#">← 前の章</a>
+    <div class="where"><a class="nb" href="#">目次</a><span id="whereText"></span><span class="bar"><i id="whereBar"></i></span></div>
+    <a class="nb" id="nextTop" href="#">次の章 →</a>
+  </div>
+</div>
+
+<!-- 章の終わり（章ページで表示） -->
+<div class="band" id="chend" hidden style="padding-top:0">
+  <div class="text">
+    <p class="sum" id="sum"></p>
+    <button type="button" class="share" id="share">この章のリンクをコピー</button>
+    <a class="next" id="nextBig" href="#"><img id="nextImg" src="ch1-park-v2.webp" alt=""><span><small id="nextSmall"></small><strong id="nextTitle"></strong><span class="go" id="nextGo">読む →</span></span></a>
+    <div class="endnav"><a class="nb" id="prevEnd" href="#">← 前の章</a><a class="nb" href="#">目次にもどる</a><a class="nb" id="nextEnd" href="#" style="margin-left:auto">次の章 →</a></div>
+  </div>
+</div>
+
+<footer class="band">
+  <div class="wrap">このサイトは、応用行動分析の考え方を、子どもと関わる人向けにやさしく紹介するサイトです。イラストの人物は架空です。<br><span class="tiny">どのページがどれくらい読まれたかを知るため、個人を特定しない形でアクセス数を数えています（クッキーは使いません）。</span></div>
+</footer>
+
+<div id="pop" role="tooltip" hidden></div>
+
+<script src="budoux-ja.js"></script>
+<script>
+{
+const URL0 = location.origin + '/';
+// 章を足すときはここに1行足す
+const CH = [
+  {id:'ch1', n:1, t:'なんで帰れないの？', d:'公園から帰れないぽんくんの話。', time:'約3分', img:'ch1-park-v2.webp', sum:'困った行動が続くときは、「この子は何を得ているかな？」と考えてみる。'},
+  {id:'ch2', n:2, t:'その前と後に、何があった？', d:'きっかけ・行動・その後で見る。', time:'約4分', img:'ch2-card-v2.webp', sum:'場面を「きっかけ・行動・その後」に分けると、行動が続く理由が見えてくる。'},
+  {id:'ch3', n:3, t:'泣く・癇癪には、どんな理由がある？', d:'行動の4つの理由。', time:'約4分', img:'ch3-icons.webp', sum:'困った行動は子どものメッセージ。「ほしい・注目・逃げたい・感覚」のどれかな？と考えてみる。'},
+  {id:'ch4', n:4, t:'じゃあ、どう関わればいい？', d:'理由に合わせた関わり方。', time:'約4分', img:'ch4-tidy.webp', sum:'やめさせるより、同じ願いをかなえる「いい方法」を教える。きっかけも変えられる。'},
+  {id:'ch5', n:5, t:'もっと知りたくなったら？', d:'本・記事・相談先。', time:'約3分', img:'ch5-reading.webp', sum:'気になったら、本や記事、相談先も頼ってみてください。'}
+];
+const GL = [
+  {k:'aba', w:'応用行動分析（ABA）', s:'行動と、その前後に起きていることの関係から行動の理由を考え、関わり方を工夫する考え方。', ex:'このサイト全体で紹介している見方です。'},
+  {k:'abc', w:'ABC（きっかけ・行動・その後）', s:'場面を、きっかけ（Antecedent）・行動（Behavior）・その後（Consequence）の3つに分けて見る方法。記録して整理することを「ABC分析」といいます。', ex:'例：「帰ろうね」と言われた → 泣いて座り込む → 遊びが延びた', ch:'ch2'},
+  {k:'kyoka', w:'強化', s:'行動のすぐ後にうれしいことが起きて、その行動が増えること。', ex:'例：泣いたら「あと5分」遊べた → 次も泣きやすくなる', ch:'ch1'},
+  {k:'kyokashi', w:'強化子', s:'行動のすぐ後に起きて、その行動を増やす「うれしいこと」。何がそうなるかは人によって違います。ほめ言葉が響かない子も、叱られることが強化子になっている子もいます。', ex:'例：ぽんくんにとっての「あと5分遊べる」', ch:'ch3'},
+  {k:'jakka', w:'弱化', s:'行動のすぐ後にいやなことが起きて、その行動が減ること。叱る・罰を与えるなどで行動を減らそうとするのが、これにあたります。', ex:'例：叱られてその場では泣きやむ。でも、どうすればよかったかは分からないまま', ch:'ch4'},
+  {k:'kino', w:'行動の機能', s:'その行動が、本人にとって果たしている役割のこと。要求・注目・逃避・感覚の4つに分けて考えることが多いです。', ex:'例：同じ「泣く」でも、公園では要求、片付けでは逃避かもしれない', ch:'ch3'},
+  {k:'yokyu', w:'要求（ほしい）', s:'行動の機能のひとつ。物や活動を手に入れたい。', ex:'例：帰る時間に泣くと、遊びが延びる', ch:'ch3'},
+  {k:'chumoku', w:'注目', s:'行動の機能のひとつ。「こっちを見て」「かまって」。', ex:'例：お母さんが電話をすると、大きな声で呼ぶ', ch:'ch3'},
+  {k:'tohi', w:'逃避（逃げたい）', s:'行動の機能のひとつ。いやなことから離れたい、やめたい。', ex:'例：片付けの時間に寝転ぶと、片付けなくてすむ', ch:'ch3'},
+  {k:'kankaku', w:'感覚', s:'行動の機能のひとつ。その行動自体の感じが心地よい、落ち着く。', ex:'例：眠くなると髪の毛をくるくる巻きつける', ch:'ch3'},
+  {k:'daitai', w:'代わりの行動（代替行動）', s:'困った行動と同じ願いを、もっと受け入れられやすい方法でかなえる行動。代わりの行動を認めて増やしていく方法を、分化強化といいます。', ex:'例：泣いて座り込む代わりに「あと1回すべり台したい」と言う', ch:'ch4'},
+  {k:'shokyo', w:'消去', s:'これまで行動の後に起きていたことを、起こさないようにすること。続けると、その行動は少しずつ減っていきます。', ex:'例：泣いても延長しない', ch:'ch4'},
+  {k:'burst', w:'消去バースト', s:'消去を始めたばかりのころ、一時的に行動が強くなったり長くなったりすること。', ex:'例：延長しなくなった最初の日、いつもより長く泣く', ch:'ch4'},
+  {k:'senko', w:'きっかけを変える（先行事象の工夫）', s:'行動が起きる前の状況を変えて、困った行動を起きにくくすること。', ex:'例：「長い針が6になったら帰ろうね」と前もって伝える', ch:'ch4'},
+  {k:'kankyo', w:'環境調整', s:'行動しやすいように、場所・物・時間・声かけなど、周りを整えること。', ex:'例：片付ける場所に、おもちゃの写真を貼っておく', ch:'ch4'},
+  {k:'assess', w:'機能的アセスメント', s:'行動の前後を観察・記録して、その行動の理由（機能）を確かめること。', ex:'例：3日間の記録から「泣くと、ほしいものが手に入っている」と分かる', ch:'ch2'},
+  {k:'prompt', w:'プロンプト', s:'できるように出す手助け。指さし・言葉・手をそえるなどがあります。できてきたら少しずつ減らしていきます。', ex:'例：「あと1回…」と、言い始めだけ言ってあげる', ch:''},
+  {k:'model', w:'モデリング', s:'お手本を見せて、まねして覚えてもらうこと。', ex:'例：お母さんが「貸して」と言ってみせる', ch:''},
+  {k:'token', w:'トークン', s:'できたらもらえるシールやポイント。たまると好きなことと交換できます。', ex:'例：片付けたらシール1枚。5枚たまったら公園へ', ch:''},
+  {k:'asd', w:'自閉スペクトラム症（ASD）', s:'人とのやりとりやコミュニケーションの特性と、興味やこだわりの強さなどの特性がある発達障害。以前の自閉症・アスペルガー症候群・広汎性発達障害などをまとめた、今の呼び方です。', ex:'応用行動分析は、ASDのある子への支援で多く使われてきました', ch:''},
+  {k:'ryoiku', w:'療育', s:'発達に特性のある子どもが、その子らしく育つための支援。児童発達支援などで行われます。', ex:'例：児童発達支援センターでの個別やグループの支援', ch:'ch5'},
+  {k:'pt', w:'ペアレント・トレーニング', s:'保護者が、行動の考え方を使った子どもとの関わり方を、少人数で学ぶプログラム。', ex:'市区町村や発達支援の機関で開かれていることがあります', ch:'ch5'},
+  {k:'pp', w:'ペアレント・プログラム', s:'子どもの行動の見方などを、気軽に学べる保護者向けのグループ。ペアレント・トレーニングより短く、市区町村で開かれることが多いです。', ex:'「子育てがちょっと大変」と感じたときの入口に', ch:'ch5'}
+];
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// 進み具合（この端末だけ）
+const KEY = 'sonokodo-done';
+let done = [];
+try { done = JSON.parse(localStorage.getItem(KEY) || '[]'); if (!Array.isArray(done)) done = []; } catch (e) { done = []; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} };
+let cardsReady = false;
+function renderTop() {
+  if (!$('cards')) return;
+  $('cards').innerHTML = CH.map(c => `<a class="card" href="/${c.id}/">
+    ${done.includes(c.id) ? '<span class="done-mark">✓ 読んだ</span>' : ''}
+    <img src="${c.img}" alt="" loading="lazy">
+    <span class="in"><small>第${c.n}章・${c.time}</small><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p></span></a>`).join('');
+  const n = CH.filter(c => done.includes(c.id)).length;
+  $('progText').textContent = `${CH.length}章中 ${n}章 読みました`;
+  $('progBar').style.width = (n / CH.length * 100) + '%';
+  if (cardsReady) document.querySelectorAll('#cards .card').forEach(c => c.classList.add('on'));
+}
+const markDone = id => { if (!done.includes(id)) { done.push(id); save(); renderTop(); } };
+
+function renderGlossary() {
+  if (!$('gl')) return;
+  $('gl').innerHTML = GL.map(g => `<div id="g-${g.k}"><h3>${esc(g.w)}</h3><p>${esc(g.s)}</p><p class="ex">${esc(g.ex)}</p>${g.ch ? `<p><a href="/${g.ch}/">→ 第${g.ch.slice(2)}章で読む</a></p>` : ''}</div>`).join('');
+}
+
+// 用語の説明（カーソルを合わせる・タップ）
+const pop = $('pop');
+let popFor = null;
+function hidePop() { pop.hidden = true; popFor = null; }
+function showPop(btn) {
+  const g = GL.find(x => x.k === btn.dataset.k); if (!g) return;
+  popFor = btn;
+  pop.innerHTML = `<b>${esc(g.w)}</b><br>${esc(g.s)}<br><a href="/yougo/#g-${g.k}">用語集で見る →</a>`;
+  pop.hidden = false;
+  const r = btn.getBoundingClientRect();
+  const w = pop.offsetWidth;
+  pop.style.left = Math.max(12, Math.min(r.left, innerWidth - w - 12)) + scrollX + 'px';
+  pop.style.top = (r.bottom + scrollY + 8) + 'px';
+}
+
+// 画面の切り替え
+let pendingTerm = null;
+const MORE = [{id:'more-kiroku', t:'記録してみよう'}, {id:'more-rekishi', t:'応用行動分析ってどこから来たの？'}, {id:'more-hoshii', t:'「ほしい」から起きる行動'}, {id:'more-chumoku', t:'「注目」から起きる行動'}, {id:'more-nigetai', t:'「逃げたい」から起きる行動'}, {id:'more-kankaku', t:'「感覚」から起きる行動'}];
+function route() {
+  const h = document.body.dataset.page || '';
+  if (!h) { const o = location.hash.slice(1); if (o && o !== 'mokuji' && (CH.some(c => c.id === o) || o === 'yougo' || MORE.some(m => m.id === o))) { location.replace('/' + o + '/'); return; } }
+  const ci = CH.findIndex(c => c.id === h);
+  const view = ci >= 0 ? 'v-' + h : (h === 'yougo' ? 'v-yougo' : (MORE.some(m => m.id === h) ? 'v-' + h : 'v-top'));
+  for (const v of document.querySelectorAll('.view')) v.hidden = v.id !== view;
+  const isCh = ci >= 0;
+  $('chbar').hidden = !isCh; $('chend').hidden = !isCh;
+  document.body.classList.toggle('is-ch', $(view).matches('.ch'));
+  if (isCh) {
+    const v = $(view);
+    v.before($('chbar')); v.after($('chend'));
+    const c = CH[ci], prev = CH[ci - 1], next = CH[ci + 1];
+    $('whereText').textContent = `${CH.length}章中 ${c.n}章`;
+    $('whereBar').style.width = (c.n / CH.length * 100) + '%';
+    for (const [el, t] of [[$('prevTop'), prev], [$('prevEnd'), prev], [$('nextTop'), next], [$('nextEnd'), next]]) {
+      el.setAttribute('aria-disabled', t ? 'false' : 'true');
+      el.href = t ? '/' + t.id + '/' : '/';
+    }
+    $('sum').textContent = 'まとめ：' + c.sum; $('sum').hidden = true;
+    if (next) {
+      $('nextBig').href = '/' + next.id + '/'; $('nextImg').src = next.img; $('nextGo').textContent = '読む →';
+      $('nextSmall').textContent = `次は 第${next.n}章・${next.time}`; $('nextTitle').textContent = next.t; delete $('nextTitle').dataset.bx; if (typeof bx === 'function') bx($('chend'));
+    } else {
+      $('nextBig').href = '/'; $('nextImg').src = 'ch1-park-v2.webp';
+      $('nextSmall').textContent = 'おつかれさまでした'; $('nextTitle').textContent = '目次にもどる'; $('nextGo').textContent = '目次へ →';
+    }
+    if (!v.querySelector('[data-quiz]')) markDone(c.id);
+  }
+  hidePop();
+  const gm = location.hash.match(/^#g-([\w-]+)$/);
+  if (gm && view === 'v-yougo') {
+    const el = $('g-' + gm[1]);
+    if (el) { el.scrollIntoView({block:'center'}); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 2000); return; }
+  }
+  if (!h && location.hash === '#mokuji') { $('mokuji').scrollIntoView(); return; }
+  window.scrollTo(0, 0);
+}
+// アクセス数（GoatCounter）：章ごとに数える
+let gcLast = null;
+function gcCount() {
+  const path = location.pathname.replace(/index\.html$/, '').replace(/(.)\/$/, '$1');
+  if (path === gcLast || !window.goatcounter || !window.goatcounter.count) return;
+  gcLast = path; window.goatcounter.count({ path });
+}
+gcCount();
+
+// 場面カード：画面に入ったら1枚ずつふわっと出す（12/21）
+(() => {
+  const box = document.querySelectorAll('.scenes');
+  if (!('IntersectionObserver' in window)) return;
+  for (const b of box) {
+    b.classList.add('pop');
+    const io = new IntersectionObserver(es => {
+      for (const en of es) if (en.isIntersecting) {
+        [...b.children].forEach((d, i) => setTimeout(() => d.classList.add('in'), i * 380));
+        io.disconnect();
+      }
+    }, { threshold: 0.15 });
+    io.observe(b);
+  }
+})();
+
+// クイズ：まちがえたらヒント、正解か「答えを見る」で解説
+for (const q of document.querySelectorAll('[data-quiz]')) {
+  const btns = q.querySelectorAll('.opts button');
+  const ans = q.querySelector('[data-ans]');
+  const hint = document.createElement('div'); hint.className = 'fb hint'; hint.hidden = true;
+  hint.innerHTML = '<img src="pk-think.webp" alt=""><div><b>× ヒントを見てみよう</b><br>' + esc(q.dataset.hint) + '<br><span class="tiny">もう一度選んでみてください。</span></div>';
+  const show = document.createElement('button'); show.type = 'button'; show.className = 'show'; show.textContent = '答えを見る'; show.hidden = true;
+  ans.before(hint); ans.before(show);
+  ans.innerHTML = '<img src="pk-cheer.webp" alt=""><div>' + ans.innerHTML + '</div>'; ans.classList.add('hint');
+  const head = document.createElement('b'); ans.querySelector('div').prepend(head);
+  const finish = (right) => {
+    head.textContent = right ? '○ せいかい！ ' : 'こたえ ';
+    q.dataset.done = '1'; ans.hidden = false; hint.hidden = true; show.hidden = true;
+    for (const b of btns) if (b.dataset.ok === '1') b.classList.add('ok');
+    const sec = q.closest('[data-ch]'); if (!sec) return;
+    if ([...sec.querySelectorAll('[data-quiz]')].every(x => x.dataset.done)) markDone('ch' + sec.dataset.ch);
+  };
+  const why = document.createElement('div'); why.className = 'fb hint why'; why.hidden = true;
+  why.innerHTML = '<img src="pk-think.webp" alt=""><div><b></b><p class="whyt"></p></div>';
+  ans.after(why);
+  if (q.querySelector('[data-why]')) { const t = document.createElement('p'); t.className = 'tiny whytip'; t.textContent = 'ほかの選択肢を押すと、それぞれの解説も読めます。'; ans.querySelector('div').append(t); }
+  for (const b of btns) b.addEventListener('click', () => {
+    if (q.dataset.done) {
+      for (const x of btns) x.classList.remove('pick');
+      if (b.dataset.why) { b.classList.add('pick'); why.querySelector('b').textContent = '「' + b.textContent + '」だと？'; why.querySelector('.whyt').textContent = b.dataset.why; why.hidden = false; if (typeof bx === 'function') { for (const e of why.querySelectorAll('[data-bx]')) delete e.dataset.bx; delete why.dataset.bx; bx(why); } }
+      else why.hidden = true;
+      return;
+    }
+    for (const x of btns) x.classList.remove('ng');
+    if (b.dataset.ok === '1') finish(true);
+    else { b.classList.add('ng'); hint.hidden = false; show.hidden = false; }
+  });
+  show.addEventListener('click', () => finish(false));
+}
+
+// 第2章の体験コーナー
+const TRY = {
+  a: {d:[3, 5, 8], t:'泣くと遊びが延びる、と覚えて、泣いている時間が少しずつ長くなっていきました。'},
+  b: {d:[8, 4, 1], t:'次の日は、いつもより長く泣きました（消去バーストといいます。第4章で紹介します）。でも泣いても延びないと分かると、だんだん短くなっていきました。歩けたときに声をかけてもらえることも、助けになっています。'}
+};
+const tryBtns = document.querySelectorAll('#try .choices button');
+for (const b of tryBtns) b.addEventListener('click', () => {
+  for (const x of tryBtns) x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+  const r = TRY[b.dataset.c];
+  $('tryOut').hidden = false;
+  $('days').innerHTML = ['次の日', '2日後', '3日後'].map((l, i) => `<div class="day"><span>${l}</span><span class="track"><i data-w="${r.d[i] * 10}"></i></span><span>${r.d[i]}分</span></div>`).join('');
+  $('tryText').textContent = r.t;
+  requestAnimationFrame(() => requestAnimationFrame(() => { for (const i of $('days').querySelectorAll('i')) i.style.width = i.dataset.w + '%'; }));
+});
+
+for (const t of document.querySelectorAll('.term')) {
+  t.addEventListener('click', e => { e.stopPropagation(); popFor === t ? hidePop() : showPop(t); });
+  t.addEventListener('mouseenter', () => { if (matchMedia('(hover:hover)').matches) { clearTimeout(popTimer); showPop(t); } });
+  t.addEventListener('mouseleave', () => { if (matchMedia('(hover:hover)').matches) popLater(); });
+}
+pop.addEventListener('click', e => { const a = e.target.closest('[data-term]'); if (a) pendingTerm = a.dataset.term; e.stopPropagation(); });
+let popTimer = null;
+function popLater() { clearTimeout(popTimer); popTimer = setTimeout(hidePop, 300); }
+pop.addEventListener('mouseenter', () => clearTimeout(popTimer));
+pop.addEventListener('mouseleave', () => { if (matchMedia('(hover:hover)').matches) popLater(); });
+document.addEventListener('click', hidePop);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') hidePop(); });
+
+// リンクのコピー
+$('share').addEventListener('click', async () => {
+  const link = location.origin + location.pathname.replace(/index\.html$/, '');
+  try { await navigator.clipboard.writeText(link); $('share').textContent = 'コピーしました'; }
+  catch (e) { $('share').textContent = link; }
+  setTimeout(() => { $('share').textContent = 'この章のリンクをコピー'; }, 3000);
+});
+
+// サイト内検索
+const INDEX = [
+  ...JSON.parse(($('searchdata') || {}).textContent || '[]'),
+  ...GL.map(g => ({href:'/yougo/#g-' + g.k, title:'用語集：' + g.w, text:g.w + ' ' + g.s + ' ' + g.ex}))
+];
+if ($('q')) $('q').addEventListener('input', () => {
+  const w = $('q').value.trim();
+  const ul = $('results');
+  if (!w) { ul.hidden = true; ul.innerHTML = ''; return; }
+  const hits = INDEX.filter(x => x.text.includes(w) || x.title.includes(w));
+  ul.hidden = false;
+  ul.innerHTML = hits.length ? hits.map(x => {
+    const i = x.text.indexOf(w);
+    const snip = i < 0 ? x.text.slice(0, 50) : x.text.slice(Math.max(0, i - 20), i + w.length + 30);
+    return `<li><a href="${x.href}"${x.term ? ` data-term="${x.term}"` : ''}><b>${esc(x.title)}</b><span>…${esc(snip)}…</span></a></li>`;
+  }).join('') : '<li><span style="color:var(--sub)">見つかりませんでした。別のことばで試してみてください。</span></li>';
+});
+if ($('results')) $('results').addEventListener('click', e => { const a = e.target.closest('[data-term]'); if (a) pendingTerm = a.dataset.term; });
+
+const BX_SEL = 'h1,h2,h3,h4,p,li,summary,.say,.opts button,.zz b,.ttl small,.key b,#nextTitle';
+const bx = root => { if (!window.budouxJa) return; root.querySelectorAll(BX_SEL).forEach(el => { if (el.dataset.bx || el.closest('.fb')) return; try { window.budouxJa.applyToElement(el); el.dataset.bx = '1'; } catch (e) {} }); };
+{ const rt = renderTop; renderTop = function () { rt(); if ($('cards')) bx($('cards')); }; }
+renderTop(); renderGlossary(); route(); bx(document);
+}
+</script>
+<script>{
+const B=document.body;
+// 章カードを順に出す（最初の1回だけ）
+const t0=performance.now();const cs=[...document.querySelectorAll('#cards .card')];let shown=0;
+const io=new IntersectionObserver(es=>{let k=0;const base=Math.max(0,1000-(performance.now()-t0));es.forEach(e=>{if(e.isIntersecting){const el=e.target;setTimeout(()=>{el.classList.add('on');if(++shown>=cs.length)cardsReady=true},base+(k++)*380);io.unobserve(el)}})},{threshold:.15});
+cs.forEach(c=>io.observe(c));
+setTimeout(()=>{cardsReady=true},8000);
+// ぽんきちのふきだし
+{const p=document.querySelector('.pkb');if(p)p.addEventListener('click',()=>{p.classList.remove('wave');void p.offsetWidth;p.classList.add('wave')});p&&p.addEventListener('animationend',e=>{if(e.target.classList.contains('paw'))p.classList.remove('wave')})}
+document.querySelectorAll('.guide img').forEach(g=>g.addEventListener('click',()=>{g.classList.remove('tap');void g.offsetWidth;g.classList.add('tap')}));
+// PC: 右に「この章の内容」
+document.querySelectorAll('.ch .band>.text').forEach(t=>{
+ const items=[];[...t.children].forEach(el=>{let n='';
+  if(el.matches('.key'))n='この章のまとめ';else if(el.matches('.scene'))n='よくある場面';else if(el.matches('.quiz'))n='考えてみよう';
+  else if(el.matches('.zzs'))n='きっかけ・行動・その後';else if(el.matches('h3'))n=el.textContent;else if(el.matches('.try'))n=(el.querySelector('h3')||{}).textContent||'やってみよう';
+  else if(el.matches('details'))n=el.querySelector('summary').textContent.replace('もっと詳しく：','詳しく：');
+  if(n)items.push([n,el])});
+ if(items.length<2)return;
+ const a=document.createElement('nav');a.className='ctoc';a.setAttribute('aria-label','この章の内容');a.innerHTML='<b>'+(t.closest('.more')?'このページの内容':'この章の内容')+'</b>';
+ items.forEach(([n,el])=>{const b=document.createElement('button');b.type='button';b.textContent=n;b.onclick=()=>el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});a.appendChild(b);el._b=b});
+ t.appendChild(a);
+ const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){a.querySelectorAll('.cur').forEach(x=>x.classList.remove('cur'));e.target._b.classList.add('cur')}}),{rootMargin:'-20% 0px -70% 0px'});
+ items.forEach(([,el])=>io2.observe(el));});
+}</script>
+</body>
+</html>

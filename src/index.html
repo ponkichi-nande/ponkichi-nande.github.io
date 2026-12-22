@@ -421,9 +421,9 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .pick a{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);color:var(--ink);text-decoration:none;font-weight:700;line-height:1.5}
 .pick img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
 .pick span{padding:10px 14px 12px;word-break:auto-phrase}
-.pick a.wide{grid-column:1/-1;flex-direction:row;align-items:center}.pick .wide img{width:calc((100% - 28px)/3)}.pick .wide span{padding:14px 20px;font-size:18px}.pick .wide em{display:block;font-style:normal;font-weight:400;font-size:16px;line-height:1.7;margin-top:6px}.pick .wide small{display:block;color:var(--teal);font-size:14px}
+.pick .wide small{display:block;color:var(--teal);font-weight:700;font-size:14px}
 .pick a:hover{border-color:var(--teal)}.pick a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-@media(max-width:760px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}.pick .wide img{width:calc((100% - 10px)/2)}.pick .wide span{padding:10px 12px;font-size:16px}.pick .wide em{display:none}.hero img.hi{max-width:270px}}
+@media(max-width:760px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}.pick a.wide{grid-column:1/-1;flex-direction:row;align-items:center}.pick .wide img{width:calc((100% - 10px)/2)}.pick .wide span{padding:10px 12px;font-size:16px}.hero img.hi{max-width:270px}}
 </style>
 <script data-goatcounter="https://ponkichi-nande.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js" onload="typeof gcCount==='function'&&gcCount()"></script>
 </head>
@@ -447,8 +447,9 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
   <div class="wrap">
     <h2>気になるのは、どの場面？</h2>
     <div class="pick">
-      <a class="wide" href="/scene-kigae/"><img src="scene-kigae.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「この服、イヤ！」と着替えない<em>朝の忙しい時間に、何を出しても「イヤ！」。理由の見分け方と、関わり方を紹介します。</em></span></a>
-      <a class="wide" href="/scene-aruku/"><img src="scene-aruku.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「歩きたくない！」と座り込む<em>抱っこから下ろすと、泣いて動かない。理由の見分け方と、関わり方を紹介します。</em></span></a>
+      <a class="wide" href="/scene-iranai/"><img src="scene-iranai.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「もういらない」…「食べる！」</span></a>
+      <a class="wide" href="/scene-kigae/"><img src="scene-kigae.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「この服、イヤ！」と着替えない</span></a>
+      <a class="wide" href="/scene-aruku/"><img src="scene-aruku.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「歩きたくない！」と座り込む</span></a>
       <a href="/ch1/"><img src="scene-omukae.webp" alt="" width="320" height="320"><span>公園から帰らない</span></a>
       <a href="/more-hoshii/"><img src="scene-super.webp" alt="" width="320" height="320"><span>お店で「買って！」と泣く</span></a>
       <a href="/more-nigetai/"><img src="scene-n-katazuke.webp" alt="" width="320" height="320"><span>片付けない</span></a>
@@ -773,15 +774,18 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
     </div>
 
     <h3>どんな理由が考えられる？</h3>
-    <p>同じ「歩きたくない！」でも、理由は子どもによって、その日によってちがいます。2つ以上重なることもあります。</p>
-    <div class="scenes why">
-      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>ほしい</b>もっと<wbr>抱っこして<wbr>ほしい<small>抱っこに<wbr>戻ると、<wbr>すぐ泣きやむ</small></p></div>
-      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>注目</b>こっちを<wbr>見て<wbr>ほしい<small>話しながら<wbr>手を<wbr>つなぐと、<wbr>歩けることがある</small></p></div>
-      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>逃げたい</b>歩くと<wbr>疲れる、<wbr>園に行きたくない<small>帰り道なら、<wbr>歩ける<wbr>日もある</small></p></div>
-      <div><img src="icon-sense.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>感覚</b>くっついて<wbr>いると<wbr>落ち着く<small>眠いときや、<wbr>不安な<wbr>ときに多い</small></p></div>
+    <p>理由は子どもによって、その日によってちがいます。<b>「これかな？」と思うものを押すと、関わり方が出ます。</b></p>
+    <div class="wys">
+      <details class="wy"><summary><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>ほしい</b>もっと<wbr>抱っこして<wbr>ほしい<small>抱っこに<wbr>戻ると、<wbr>すぐ泣きやむ</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>「抱っこして」と言えたときに、抱っこする。</li><li>「あの木まで歩いたら抱っこね」と、先に約束する。</li></ul><a href="/more-hoshii/">「ほしい」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>注目</b>こっちを<wbr>見て<wbr>ほしい<small>話しながら<wbr>手を<wbr>つなぐと、<wbr>歩けることがある</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>手をつないで、話しながら歩く。</li><li>歩けているときに、「いっしょに歩けてうれしいな」と声をかける。</li></ul><a href="/more-chumoku/">「注目」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>逃げたい</b>歩くと<wbr>疲れる、<wbr>園に行きたくない<small>帰り道なら、<wbr>歩ける<wbr>日もある</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>歩く道のりを短くする。門の前だけでも十分です。</li><li>園に着いてからの楽しみを、1つ話しておく。</li></ul><a href="/more-nigetai/">「逃げたい」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-sense.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>感覚</b>くっついて<wbr>いると<wbr>落ち着く<small>眠いときや、<wbr>不安な<wbr>ときに多い</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>眠い日や不安そうな日は、抱っこで行く日にする。</li><li>少しくっついてから、手をつないで歩く。</li></ul><a href="/more-kankaku/">「感覚」をもっとくわしく</a></div></details>
     </div>
-    <p>手がかりは、<mark>「いつ起きるか」と「何があると落ち着くか」</mark>です。行きと帰り、眠い日と元気な日でくらべてみると、見えやすくなります。</p>
-    <p>足を痛がる、歩き方がいつもとちがう、急に歩きたがらなくなった。そんなときは、くつや足を見て、気になれば小児科などに相談してください。</p>
+    <p>迷ったら、<mark>いつ起きるか</mark>を見てください。行きと帰り、眠い日と元気な日をくらべると、理由が見えやすくなります。</p>
 
     <h3>前もってできること</h3>
     <p class="hs">できそうなものを、1つから。</p>
@@ -811,19 +815,13 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
       <p>抱っこを減らすより、「泣く」を「抱っこして」に変えていく、と考えてみてください。</p>
     </details>
 
+    <p>足を痛がる、歩き方がいつもとちがう、急に歩きたがらなくなった。そんなときは、くつや足を見て、気になれば小児科などに相談してください。</p>
+
     <div class="key"><img class="pk" src="pk-idea.webp" alt="" width="325" height="400"><div><b>ぽんきちの「このページのまとめ」</b><ul>
       <li>「いつ起きるか」「何があると落ち着くか」で理由を考える</li>
       <li>下ろす前に、どこから歩くかを伝えておく</li>
       <li>近くの目標まで歩けたら、すぐに伝える</li>
     </ul></div></div>
-
-    <h3>理由から、もっとくわしく</h3>
-    <div class="mls">
-    <a class="morelink" href="/more-hoshii/"><small>もっと知りたい人へ</small><b>「ほしい」から起きる行動</b><span>→</span></a>
-    <a class="morelink" href="/more-chumoku/"><small>もっと知りたい人へ</small><b>「注目」から起きる行動</b><span>→</span></a>
-    <a class="morelink" href="/more-nigetai/"><small>もっと知りたい人へ</small><b>「逃げたい」から起きる行動</b><span>→</span></a>
-    <a class="morelink" href="/more-kankaku/"><small>もっと知りたい人へ</small><b>「感覚」から起きる行動</b><span>→</span></a>
-    </div>
   </div></div>
 </section>
 
@@ -840,15 +838,18 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
     </div>
 
     <h3>どんな理由が考えられる？</h3>
-    <p>同じ行動でも、理由は子どもによって、その日によってちがいます。2つ以上重なることもあります。</p>
-    <div class="scenes why">
-      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>ほしい</b>自分で<wbr>選びたい、<wbr>自分で着たい<small>選べると、<wbr>すっと<wbr>着ることがある</small></p></div>
-      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>注目</b>追いかけて<wbr>もらうのが<wbr>楽しい<small>逃げながら、<wbr>大人の顔を<wbr>見て笑う</small></p></div>
-      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>逃げたい</b>遊びを<wbr>やめたくない、<wbr>出かけたくない<small>楽しい予定の日は、<wbr>すんなり<wbr>着ることがある</small></p></div>
-      <div><img src="icon-sense.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>感覚</b>ちくちくする、<wbr>きついなど、<wbr>着心地がいや<small>いつも<wbr>同じ服や、<wbr>同じ素材を<wbr>いやがる</small></p></div>
+    <p>理由は子どもによって、その日によってちがいます。<b>「これかな？」と思うものを押すと、関わり方が出ます。</b></p>
+    <div class="wys">
+      <details class="wy"><summary><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>ほしい</b>自分で<wbr>選びたい、<wbr>自分で着たい<small>選べると、<wbr>すっと<wbr>着ることがある</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>服を2つ見せて、選んでもらう。</li><li>自分で着られる所は、少し待って見守る。</li></ul><a href="/more-hoshii/">「ほしい」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>注目</b>追いかけて<wbr>もらうのが<wbr>楽しい<small>逃げながら、<wbr>大人の顔を<wbr>見て笑う</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>逃げても追いかけず、着る場所で待つ。</li><li>着ているときに、たくさん声をかける。</li></ul><a href="/more-chumoku/">「注目」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>逃げたい</b>遊びを<wbr>やめたくない、<wbr>出かけたくない<small>楽しい予定の日は、<wbr>すんなり<wbr>着ることがある</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>着替えたあとの楽しみを、先に伝える。</li><li>遊びは「あと1回でおしまい」と、区切りをつける。</li></ul><a href="/more-nigetai/">「逃げたい」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-sense.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>感覚</b>ちくちくする、<wbr>きついなど、<wbr>着心地がいや<small>いつも<wbr>同じ服や、<wbr>同じ素材を<wbr>いやがる</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>タグを切る、素材やサイズを変えるなど、服のほうを変える。</li><li>いやがらずに着られる服を、いくつかそろえておく。</li></ul><a href="/more-kankaku/">「感覚」をもっとくわしく</a></div></details>
     </div>
-    <p>手がかりは、<mark>「どんな日に、どの服でいやがるか」と「逃げたあとに何が起きるか」</mark>です。楽しい予定の日はすんなり着るなら、服ではなく、行き先がいやなのかもしれません。</p>
-    <p>着心地がいやなときは、タグを切る、素材やサイズを変えるなど、服のほうを変えると着られることがあります。</p>
+    <p>迷ったら、<mark>どんな日に、どの服でいやがるか</mark>を見てください。楽しい予定の日はすんなり着るなら、服ではなく、行き先がいやなのかもしれません。</p>
 
     <h3>前もってできること</h3>
     <p class="hs">できそうなものを、1つから。</p>
@@ -878,14 +879,6 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
       <li>服は前の晩に、2つから選んでおく</li>
       <li>着られたときに、たくさん関わる</li>
     </ul></div></div>
-
-    <h3>理由から、もっとくわしく</h3>
-    <div class="mls">
-    <a class="morelink" href="/more-hoshii/"><small>もっと知りたい人へ</small><b>「ほしい」から起きる行動</b><span>→</span></a>
-    <a class="morelink" href="/more-chumoku/"><small>もっと知りたい人へ</small><b>「注目」から起きる行動</b><span>→</span></a>
-    <a class="morelink" href="/more-nigetai/"><small>もっと知りたい人へ</small><b>「逃げたい」から起きる行動</b><span>→</span></a>
-    <a class="morelink" href="/more-kankaku/"><small>もっと知りたい人へ</small><b>「感覚」から起きる行動</b><span>→</span></a>
-    </div>
   </div></div>
 </section>
 
@@ -961,14 +954,16 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
     </div>
 
     <h3>どんな理由が考えられる？</h3>
-    <p>同じ行動でも、理由は子どもによって、その日によってちがいます。2つ以上重なることもあります。</p>
-    <div class="scenes why">
-      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>ほしい</b>取って<wbr>ほしい<wbr>物や、<wbr>やって<wbr>ほしい<wbr>ことがある<small>かなうと、<wbr>離れていく</small></p></div>
-      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>注目</b>こっちを<wbr>見て<wbr>ほしい<small>返事を<wbr>すると、<wbr>いったん落ち着く</small></p></div>
-      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>逃げたい</b>ひとりで<wbr>待つ<wbr>時間が、<wbr>つまらない<small>話が<wbr>長くなるほど、<wbr>声が大きくなる</small></p></div>
+    <p>理由は子どもによって、その日によってちがいます。<b>「これかな？」と思うものを押すと、関わり方が出ます。</b></p>
+    <div class="wys">
+      <details class="wy"><summary><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>ほしい</b>取って<wbr>ほしい<wbr>物や、<wbr>やって<wbr>ほしい<wbr>ことがある<small>かなうと、<wbr>離れていく</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>「取って」「やって」など、してほしいことの言い方を教える。</li><li>すぐできることは先にすませて、話に戻る。</li></ul><a href="/more-hoshii/">「ほしい」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>注目</b>こっちを<wbr>見て<wbr>ほしい<small>返事を<wbr>すると、<wbr>いったん落ち着く</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>話す前に1〜2分、しっかり関わっておく。</li><li>トントンで呼べたら、すぐに振り向く。</li></ul><a href="/more-chumoku/">「注目」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>逃げたい</b>ひとりで<wbr>待つ<wbr>時間が、<wbr>つまらない<small>話が<wbr>長くなるほど、<wbr>声が大きくなる</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>待つ間にできる遊びを用意する。</li><li>砂時計などで、終わりを見えるようにする。</li></ul><a href="/more-nigetai/">「逃げたい」をもっとくわしく</a></div></details>
     </div>
-    <p>手がかりは、<mark>「返事をしたあと、何を話すか」</mark>です。用事がはっきりあるなら「ほしい」、とくに用事がなく、うれしそうに話し続けるなら「注目」かもしれません。</p>
-    <p>小さい子が待てる時間は、とても短いものです。待てないのは、わがままだからとはかぎりません。</p>
+    <p>迷ったら、<mark>返事をしたあと、何を話すか</mark>を見てください。用事がはっきりあるなら「ほしい」、うれしそうに話し続けるなら「注目」かもしれません。</p>
 
     <h3>前もってできること</h3>
     <p class="hs">できそうなものを、1つから。</p>
@@ -993,18 +988,13 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
       <p>トントンなどの呼び方を先に教えて、そちらにはしっかり応える。この2つをセットにしてみてください。</p>
     </details>
 
+    <p>小さい子が待てる時間は、とても短いものです。待てないのは、わがままだからとはかぎりません。</p>
+
     <div class="key"><img class="pk" src="pk-idea.webp" alt="" width="325" height="400"><div><b>ぽんきちの「このページのまとめ」</b><ul>
       <li>返事をしたあと、何を話すかを見る</li>
       <li>困らない呼び方を、先に教えておく</li>
       <li>少しでも待てたら、約束どおり聞く</li>
     </ul></div></div>
-
-    <h3>理由から、もっとくわしく</h3>
-    <div class="mls">
-    <a class="morelink" href="/more-hoshii/"><small>もっと知りたい人へ</small><b>「ほしい」から起きる行動</b><span>→</span></a>
-    <a class="morelink" href="/more-chumoku/"><small>もっと知りたい人へ</small><b>「注目」から起きる行動</b><span>→</span></a>
-    <a class="morelink" href="/more-nigetai/"><small>もっと知りたい人へ</small><b>「逃げたい」から起きる行動</b><span>→</span></a>
-    </div>
   </div></div>
 </section>
 
@@ -1021,15 +1011,18 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
     </div>
 
     <h3>どんな理由が考えられる？</h3>
-    <p>同じ行動でも、理由は子どもによって、その日によってちがいます。2つ以上重なることもあります。</p>
-    <div class="scenes why">
-      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>ほしい</b>まだ<wbr>遊びたい、<wbr>もう1冊<wbr>読んで<wbr>ほしい<small>「あと1冊」が<wbr>かなうと、<wbr>落ち着く</small></p></div>
-      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>注目</b>追いかけて<wbr>もらうのが<wbr>楽しい<small>「寝なさい！」と<wbr>言うほど、<wbr>笑って<wbr>走る</small></p></div>
-      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>逃げたい</b>暗いのが<wbr>こわい、<wbr>まだ眠くない<small>明かりが<wbr>少し<wbr>あると、<wbr>落ち着く</small></p></div>
-      <div><img src="icon-sense.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>感覚</b>跳んだり<wbr>走ったりする<wbr>感じが<wbr>楽しい<small>声を<wbr>かけなくても、<wbr>ひとりで続ける</small></p></div>
+    <p>理由は子どもによって、その日によってちがいます。<b>「これかな？」と思うものを押すと、関わり方が出ます。</b></p>
+    <div class="wys">
+      <details class="wy"><summary><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>ほしい</b>まだ<wbr>遊びたい、<wbr>もう1冊<wbr>読んで<wbr>ほしい<small>「あと1冊」が<wbr>かなうと、<wbr>落ち着く</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>「あと1冊」を先に決めて、読んだらおしまいにする。</li><li>「続きは明日ね」と伝えて、絵本を枕元に置く。</li></ul><a href="/more-hoshii/">「ほしい」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>注目</b>追いかけて<wbr>もらうのが<wbr>楽しい<small>「寝なさい！」と<wbr>言うほど、<wbr>笑って<wbr>走る</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>追いかけず、ふとんで静かに待つ。</li><li>ふとんに戻れたときに、ゆっくり話を聞く。</li></ul><a href="/more-chumoku/">「注目」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>逃げたい</b>暗いのが<wbr>こわい、<wbr>まだ眠くない<small>明かりが<wbr>少し<wbr>あると、<wbr>落ち着く</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>小さな明かりをつけておく。</li><li>眠くなさそうな日が続くなら、昼寝の長さや起きる時間を見直す。</li></ul><a href="/more-nigetai/">「逃げたい」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-sense.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>感覚</b>跳んだり<wbr>走ったりする<wbr>感じが<wbr>楽しい<small>声を<wbr>かけなくても、<wbr>ひとりで続ける</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>体を動かす遊びは、夕方までにたっぷりする。</li><li>寝る前は、絵本など静かな遊びに変える。</li></ul><a href="/more-kankaku/">「感覚」をもっとくわしく</a></div></details>
     </div>
-    <p>手がかりは、<mark>「声をかけると増えるか」と「電気が少しついていると落ち着くか」</mark>です。声をかけるほど笑って走るなら「注目」、明かりがあると落ち着くなら、暗さがいやなのかもしれません。</p>
-    <p>昼寝が長い日や、起きた時間がおそい日は、まだ眠くないだけのこともあります。いびきがひどい、夜に何度も起きるなど、眠りで気になることが続くときは、小児科で相談してください。</p>
+    <p>迷ったら、<mark>声をかけると増えるか</mark>を見てください。声をかけるほど笑って走るなら、「注目」かもしれません。</p>
 
     <h3>前もってできること</h3>
     <p class="hs">できそうなものを、1つから。</p>
@@ -1054,19 +1047,13 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
       <p>こわがらせるより、「ふとんに入ったら、お話ししよう」と、ふとんの中の楽しみを伝えるほうがおすすめです。</p>
     </details>
 
+    <p>昼寝が長い日や、起きた時間がおそい日は、まだ眠くないだけのこともあります。いびきがひどい、夜に何度も起きるなど、眠りで気になることが続くときは、小児科で相談してください。</p>
+
     <div class="key"><img class="pk" src="pk-idea.webp" alt="" width="325" height="400"><div><b>ぽんきちの「このページのまとめ」</b><ul>
       <li>声をかけると増えるかどうかを見る</li>
       <li>寝るまでの順番を、毎日同じにする</li>
       <li>ふとんに戻れたときに、ゆっくり関わる</li>
     </ul></div></div>
-
-    <h3>理由から、もっとくわしく</h3>
-    <div class="mls">
-    <a class="morelink" href="/more-hoshii/"><small>もっと知りたい人へ</small><b>「ほしい」から起きる行動</b><span>→</span></a>
-    <a class="morelink" href="/more-chumoku/"><small>もっと知りたい人へ</small><b>「注目」から起きる行動</b><span>→</span></a>
-    <a class="morelink" href="/more-nigetai/"><small>もっと知りたい人へ</small><b>「逃げたい」から起きる行動</b><span>→</span></a>
-    <a class="morelink" href="/more-kankaku/"><small>もっと知りたい人へ</small><b>「感覚」から起きる行動</b><span>→</span></a>
-    </div>
   </div></div>
 </section>
 

@@ -422,9 +422,9 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .pick a{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);color:var(--ink);text-decoration:none;font-weight:700;line-height:1.5}
 .pick img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
 .pick span{padding:10px 14px 12px;word-break:auto-phrase}
-.pick a.wide{grid-column:1/-1;flex-direction:row;align-items:center}.pick .wide img{width:calc((100% - 28px)/3)}.pick .wide span{padding:14px 20px;font-size:18px}.pick .wide em{display:block;font-style:normal;font-weight:400;font-size:16px;line-height:1.7;margin-top:6px}.pick .wide small{display:block;color:var(--teal);font-size:14px}
+.pick .wide small{display:block;color:var(--teal);font-weight:700;font-size:14px}
 .pick a:hover{border-color:var(--teal)}.pick a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-@media(max-width:760px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}.pick .wide img{width:calc((100% - 10px)/2)}.pick .wide span{padding:10px 12px;font-size:16px}.pick .wide em{display:none}.hero img.hi{max-width:270px}}
+@media(max-width:760px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}.pick a.wide{grid-column:1/-1;flex-direction:row;align-items:center}.pick .wide img{width:calc((100% - 10px)/2)}.pick .wide span{padding:10px 12px;font-size:16px}.hero img.hi{max-width:270px}}
 </style>
 <script data-goatcounter="https://ponkichi-nande.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js" onload="typeof gcCount==='function'&&gcCount()"></script>
 </head>
@@ -459,15 +459,18 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
     </div>
 
     <h3>どんな理由が考えられる？</h3>
-    <p>同じ行動でも、理由は子どもによって、その日によってちがいます。2つ以上重なることもあります。</p>
-    <div class="scenes why">
-      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>ほしい</b>自分で<wbr>選びたい、<wbr>自分で着たい<small>選べると、<wbr>すっと<wbr>着ることがある</small></p></div>
-      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>注目</b>追いかけて<wbr>もらうのが<wbr>楽しい<small>逃げながら、<wbr>大人の顔を<wbr>見て笑う</small></p></div>
-      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>逃げたい</b>遊びを<wbr>やめたくない、<wbr>出かけたくない<small>楽しい予定の日は、<wbr>すんなり<wbr>着ることがある</small></p></div>
-      <div><img src="icon-sense.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>感覚</b>ちくちくする、<wbr>きついなど、<wbr>着心地がいや<small>いつも<wbr>同じ服や、<wbr>同じ素材を<wbr>いやがる</small></p></div>
+    <p>理由は子どもによって、その日によってちがいます。<b>「これかな？」と思うものを押すと、関わり方が出ます。</b></p>
+    <div class="wys">
+      <details class="wy"><summary><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>ほしい</b>自分で<wbr>選びたい、<wbr>自分で着たい<small>選べると、<wbr>すっと<wbr>着ることがある</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>服を2つ見せて、選んでもらう。</li><li>自分で着られる所は、少し待って見守る。</li></ul><a href="/more-hoshii/">「ほしい」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>注目</b>追いかけて<wbr>もらうのが<wbr>楽しい<small>逃げながら、<wbr>大人の顔を<wbr>見て笑う</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>逃げても追いかけず、着る場所で待つ。</li><li>着ているときに、たくさん声をかける。</li></ul><a href="/more-chumoku/">「注目」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>逃げたい</b>遊びを<wbr>やめたくない、<wbr>出かけたくない<small>楽しい予定の日は、<wbr>すんなり<wbr>着ることがある</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>着替えたあとの楽しみを、先に伝える。</li><li>遊びは「あと1回でおしまい」と、区切りをつける。</li></ul><a href="/more-nigetai/">「逃げたい」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-sense.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>感覚</b>ちくちくする、<wbr>きついなど、<wbr>着心地がいや<small>いつも<wbr>同じ服や、<wbr>同じ素材を<wbr>いやがる</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>タグを切る、素材やサイズを変えるなど、服のほうを変える。</li><li>いやがらずに着られる服を、いくつかそろえておく。</li></ul><a href="/more-kankaku/">「感覚」をもっとくわしく</a></div></details>
     </div>
-    <p>手がかりは、<mark>「どんな日に、どの服でいやがるか」と「逃げたあとに何が起きるか」</mark>です。楽しい予定の日はすんなり着るなら、服ではなく、行き先がいやなのかもしれません。</p>
-    <p>着心地がいやなときは、タグを切る、素材やサイズを変えるなど、服のほうを変えると着られることがあります。</p>
+    <p>迷ったら、<mark>どんな日に、どの服でいやがるか</mark>を見てください。楽しい予定の日はすんなり着るなら、服ではなく、行き先がいやなのかもしれません。</p>
 
     <h3>前もってできること</h3>
     <p class="hs">できそうなものを、1つから。</p>
@@ -497,14 +500,6 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
       <li>服は前の晩に、2つから選んでおく</li>
       <li>着られたときに、たくさん関わる</li>
     </ul></div></div>
-
-    <h3>理由から、もっとくわしく</h3>
-    <div class="mls">
-    <a class="morelink" href="/more-hoshii/"><small>もっと知りたい人へ</small><b>「ほしい」から起きる行動</b><span>→</span></a>
-    <a class="morelink" href="/more-chumoku/"><small>もっと知りたい人へ</small><b>「注目」から起きる行動</b><span>→</span></a>
-    <a class="morelink" href="/more-nigetai/"><small>もっと知りたい人へ</small><b>「逃げたい」から起きる行動</b><span>→</span></a>
-    <a class="morelink" href="/more-kankaku/"><small>もっと知りたい人へ</small><b>「感覚」から起きる行動</b><span>→</span></a>
-    </div>
   </div></div>
 </section>
 

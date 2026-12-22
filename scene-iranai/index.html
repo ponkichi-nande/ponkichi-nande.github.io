@@ -387,6 +387,15 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 /* 場面ページの「理由」：言葉の途中で改行しない（改行してよい所に <wbr> を入れる） */
 .L3 .scenes.why p,.L3 .scenes.why small{word-break:keep-all;line-break:strict;overflow-wrap:anywhere;text-wrap:wrap}
 .scenes.why small{display:block;color:var(--sub);font-size:14px;margin-top:2px}
+/* 場面ページの「前もって」「その場で」：題・せりふ・ひとことに分ける */
+.pre{display:grid;gap:14px;margin:14px 0}
+.pre>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.pre b,.tips.sc b{display:block;font-family:"Zen Maru Gothic",sans-serif;line-height:1.5;margin:0}
+.L3 .pre p,.L3 .tips.sc p{margin:0;line-height:1.6}
+.L3 .pre .sq,.L3 .tips.sc .sq{display:table;background:var(--tealbg);border-radius:10px;padding:6px 12px;margin-top:8px}
+.L3 .pre .nt,.L3 .tips.sc .nt{color:var(--sub);font-size:14px;margin-top:8px}
+.L3 .pre b,.L3 .tips.sc b{word-break:keep-all;overflow-wrap:anywhere;text-wrap:wrap}
+.tips.sc{gap:14px}
 .mls{display:grid;gap:10px}
 .mls .morelink{margin:0}
 /* トップ：場面からえらぶ（12/22） */
@@ -443,17 +452,17 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
     <p>食べる量は、日によって大きく変わるものです。体重が増えない、食べられる物がとても少ない、飲みこみにくそうなど、気になることがあれば、小児科や健診で相談してください。</p>
 
     <h3>前もってできること</h3>
-    <ul>
-      <li><b>終わりの合図を決めておく</b><br>「ごちそうさまを言ったら、おしまいだよ」と、食べる前に伝えます。</li>
-      <li><b>はじめは少なめに盛る</b><br>「全部食べられた」で終わりやすくなります。足りなければ、おかわりします。</li>
-      <li><b>気がそれる物を、見えない所へ</b><br>テレビを消す、おもちゃを片付けておくなど。</li>
-    </ul>
+    <div class="pre">
+      <div><b>終わりの合図を決めておく</b><p class="sq">「ごちそうさまを言ったら、おしまいだよ」</p></div>
+      <div><b>はじめは少なめに盛る</b><p class="sq">「足りなかったら、おかわりしようね」</p><p class="nt">全部食べて終わりやすくなります。</p></div>
+      <div><b>気がそれる物を、見えない所へ</b><p class="nt">テレビを消す、おもちゃを片付けるなど。</p></div>
+    </div>
 
     <h3>その場での関わり方</h3>
-    <div class="tips">
-      <div><span class="n">1</span><img class="tipimg" src="hoshii-tip-2.webp" alt="お母さんが指を1本立てて伝え、男の子がうなずく" width="320" height="320" loading="lazy"><div><b>下げる前に、1回だけたしかめる</b>「ごちそうさま？ まだ食べる？」。いきなり下げないことで、びっくりして泣くのをへらせます。</div></div>
-      <div><span class="n">2</span><img class="tipimg" src="hoshii-tip-1.webp" alt="男の子が両手を出して伝え、お母さんが笑顔でわたす" width="320" height="320" loading="lazy"><div><b>「まだ食べる」と言えたら、1回は戻す</b>「教えてくれたね。じゃあ、座って食べよう」。戻すのは1回だけ、などと家で決めておくと、迷いにくくなります。</div></div>
-      <div><span class="n">3</span><img class="tipimg" src="hoshii-tip-3.webp" alt="泣いている男の子のそばで、お母さんがしゃがんでおだやかに待つ" width="320" height="320" loading="lazy"><div><b>おしまいにしたら、おだやかにそのまま</b>「食べたかったね。次はおやつの時間だよ」。気持ちは受けとめて、次に食べられる時間を伝えます。</div></div>
+    <div class="tips sc">
+      <div><span class="n">1</span><img class="tipimg" src="hoshii-tip-2.webp" alt="お母さんが指を1本立てて伝え、男の子がうなずく" width="320" height="320" loading="lazy"><div><b>下げる前に、1回だけたしかめる</b><p class="sq">「ごちそうさま？ まだ食べる？」</p><p class="nt">いきなり下げると、びっくりしてしまいます。</p></div></div>
+      <div><span class="n">2</span><img class="tipimg" src="hoshii-tip-1.webp" alt="男の子が両手を出して伝え、お母さんが笑顔でわたす" width="320" height="320" loading="lazy"><div><b>「まだ食べる」と言えたら、1回は戻す</b><p class="sq">「教えてくれたね。座って食べよう」</p><p class="nt">何回まで戻すか、家で決めておくと迷いません。</p></div></div>
+      <div><span class="n">3</span><img class="tipimg" src="hoshii-tip-3.webp" alt="泣いている男の子のそばで、お母さんがしゃがんでおだやかに待つ" width="320" height="320" loading="lazy"><div><b>おしまいにしたら、おだやかに</b><p class="sq">「食べたかったね。次はおやつだよ」</p><p class="nt">次に食べられる時間を伝えます。</p></div></div>
     </div>
     <p>一度おしまいにするのは、こらしめるためではありません。小さい子は、おなかがすいているようなら、おにぎりなどを少し足してもかまいません。</p>
 
@@ -747,7 +756,7 @@ if ($('q')) $('q').addEventListener('input', () => {
 });
 if ($('results')) $('results').addEventListener('click', e => { const a = e.target.closest('[data-term]'); if (a) pendingTerm = a.dataset.term; });
 
-const BX_SEL = 'h1,h2,h3,h4,p,li,summary,.say,.opts button,.zz b,.ttl small,.key b,#nextTitle';
+const BX_SEL = 'h1,h2,h3,h4,p,li,summary,.say,.opts button,.zz b,.ttl small,.key b,.pre b,.tips.sc b,#nextTitle';
 const bx = root => { if (!window.budouxJa) return; root.querySelectorAll(BX_SEL).forEach(el => { if (el.dataset.bx || el.closest('.fb')) return; try { window.budouxJa.applyToElement(el); el.dataset.bx = '1'; } catch (e) {} }); };
 { const rt = renderTop; renderTop = function () { rt(); if ($('cards')) bx($('cards')); }; }
 renderTop(); renderGlossary(); route(); bx(document);

@@ -387,6 +387,15 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 /* 場面ページの「理由」：言葉の途中で改行しない（改行してよい所に <wbr> を入れる） */
 .L3 .scenes.why p,.L3 .scenes.why small{word-break:keep-all;line-break:strict;overflow-wrap:anywhere;text-wrap:wrap}
 .scenes.why small{display:block;color:var(--sub);font-size:14px;margin-top:2px}
+/* 場面ページの「前もって」「その場で」：題・せりふ・ひとことに分ける */
+.pre{display:grid;gap:14px;margin:14px 0}
+.pre>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.pre b,.tips.sc b{display:block;font-family:"Zen Maru Gothic",sans-serif;line-height:1.5;margin:0}
+.L3 .pre p,.L3 .tips.sc p{margin:0;line-height:1.6}
+.L3 .pre .sq,.L3 .tips.sc .sq{display:table;background:var(--tealbg);border-radius:10px;padding:6px 12px;margin-top:8px}
+.L3 .pre .nt,.L3 .tips.sc .nt{color:var(--sub);font-size:14px;margin-top:8px}
+.L3 .pre b,.L3 .tips.sc b{word-break:keep-all;overflow-wrap:anywhere;text-wrap:wrap}
+.tips.sc{gap:14px}
 .mls{display:grid;gap:10px}
 .mls .morelink{margin:0}
 /* トップ：場面からえらぶ（12/22） */
@@ -442,17 +451,17 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
     <p>タグがちくちくする、首まわりがきついなど、着心地がいやで着られない子もいます。いつも同じ服をいやがるときは、素材やサイズも見てみてください。</p>
 
     <h3>前もってできること</h3>
-    <ul>
-      <li><b>服は前の晩に、2つから選んでおく</b><br>「青と黄色、明日はどっちにする？」。朝に決めることが1つへります。</li>
-      <li><b>着替えのあとに、楽しみを置く</b><br>「着替えたら、ごはん」「着替えたら、ブロック」。順番を毎朝同じにすると、見通しが持てます。</li>
-      <li><b>着る場所を決める</b><br>おもちゃやテレビが見えない場所だと、気がそれにくくなります。</li>
-    </ul>
+    <div class="pre">
+      <div><b>前の晩に、2つから選んでおく</b><p class="sq">「青と黄色、どっちにする？」</p><p class="nt">朝に決めることが1つへります。</p></div>
+      <div><b>着替えのあとに、楽しみを置く</b><p class="sq">「着替えたら、ごはんだよ」</p><p class="nt">毎朝同じ順番だと、見通しが持てます。</p></div>
+      <div><b>着る場所を決める</b><p class="nt">おもちゃやテレビが見えない所がおすすめです。</p></div>
+    </div>
 
     <h3>その場での関わり方</h3>
-    <div class="tips">
-      <div><span class="n">1</span><img class="tipimg" src="hoshii-tip-4.webp" alt="お母さんが2つのものを見せ、男の子がどちらにするか考える" width="320" height="320" loading="lazy"><div><b>選ぶのは、2つから</b>「何着る？」ではなく「こっちとこっち、どっち？」。どちらもイヤなら「じゃあ、ママが決めるね」と短く終わらせます。</div></div>
-      <div><span class="n">2</span><img class="tipimg" src="nigetai-tip-2.webp" alt="お母さんがしゃがんで、男の子と両手をつなぐ" width="320" height="320" loading="lazy"><div><b>追いかけず、そばに行って1つだけ</b>「片方のうでだけ通そう」。小さく始めて、残りは手伝っても大丈夫です。</div></div>
-      <div><span class="n">3</span><img class="tipimg" src="nigetai-tip-3.webp" alt="お母さんと男の子が笑顔でハイタッチする" width="320" height="320" loading="lazy"><div><b>着られたら、すぐに伝える</b>「自分でそで通せたね」。逃げたときより、着られたときにたくさん関わります。</div></div>
+    <div class="tips sc">
+      <div><span class="n">1</span><img class="tipimg" src="hoshii-tip-4.webp" alt="お母さんが2つのものを見せ、男の子がどちらにするか考える" width="320" height="320" loading="lazy"><div><b>選ぶのは、2つから</b><p class="sq">「こっちとこっち、どっち？」</p><p class="nt">どちらもイヤなら、大人が決めて短く終わらせます。</p></div></div>
+      <div><span class="n">2</span><img class="tipimg" src="nigetai-tip-2.webp" alt="お母さんがしゃがんで、男の子と両手をつなぐ" width="320" height="320" loading="lazy"><div><b>追いかけず、1つだけ</b><p class="sq">「片方のうでだけ、通そう」</p><p class="nt">残りは手伝っても大丈夫です。</p></div></div>
+      <div><span class="n">3</span><img class="tipimg" src="nigetai-tip-3.webp" alt="お母さんと男の子が笑顔でハイタッチする" width="320" height="320" loading="lazy"><div><b>着られたら、すぐに伝える</b><p class="sq">「自分でそで通せたね」</p><p class="nt">逃げたときより、着られたときにたくさん関わります。</p></div></div>
     </div>
     <p>間に合わない朝は、大人が着せて出ても大丈夫。前の晩から着ていける服で寝る、というご家庭もあります。</p>
 
@@ -747,7 +756,7 @@ if ($('q')) $('q').addEventListener('input', () => {
 });
 if ($('results')) $('results').addEventListener('click', e => { const a = e.target.closest('[data-term]'); if (a) pendingTerm = a.dataset.term; });
 
-const BX_SEL = 'h1,h2,h3,h4,p,li,summary,.say,.opts button,.zz b,.ttl small,.key b,#nextTitle';
+const BX_SEL = 'h1,h2,h3,h4,p,li,summary,.say,.opts button,.zz b,.ttl small,.key b,.pre b,.tips.sc b,#nextTitle';
 const bx = root => { if (!window.budouxJa) return; root.querySelectorAll(BX_SEL).forEach(el => { if (el.dataset.bx || el.closest('.fb')) return; try { window.budouxJa.applyToElement(el); el.dataset.bx = '1'; } catch (e) {} }); };
 { const rt = renderTop; renderTop = function () { rt(); if ($('cards')) bx($('cards')); }; }
 renderTop(); renderGlossary(); route(); bx(document);

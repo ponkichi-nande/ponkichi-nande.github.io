@@ -387,6 +387,15 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 /* 場面ページの「理由」：言葉の途中で改行しない（改行してよい所に <wbr> を入れる） */
 .L3 .scenes.why p,.L3 .scenes.why small{word-break:keep-all;line-break:strict;overflow-wrap:anywhere;text-wrap:wrap}
 .scenes.why small{display:block;color:var(--sub);font-size:14px;margin-top:2px}
+/* 場面ページの「前もって」「その場で」：題・せりふ・ひとことに分ける */
+.pre{display:grid;gap:14px;margin:14px 0}
+.pre>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.pre b,.tips.sc b{display:block;font-family:"Zen Maru Gothic",sans-serif;line-height:1.5;margin:0}
+.L3 .pre p,.L3 .tips.sc p{margin:0;line-height:1.6}
+.L3 .pre .sq,.L3 .tips.sc .sq{display:table;background:var(--tealbg);border-radius:10px;padding:6px 12px;margin-top:8px}
+.L3 .pre .nt,.L3 .tips.sc .nt{color:var(--sub);font-size:14px;margin-top:8px}
+.L3 .pre b,.L3 .tips.sc b{word-break:keep-all;overflow-wrap:anywhere;text-wrap:wrap}
+.tips.sc{gap:14px}
 .mls{display:grid;gap:10px}
 .mls .morelink{margin:0}
 /* トップ：場面からえらぶ（12/22） */
@@ -444,17 +453,17 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
     <p>小さい子が待てる時間は、とても短いものです。待てないのは、わがままだからとはかぎりません。</p>
 
     <h3>前もってできること</h3>
-    <ul>
-      <li><b>話す前に、先に少し関わる</b><br>1〜2分でも、ひざにのせたり、話を聞いたりしてから始めます。</li>
-      <li><b>終わりが分かるように伝える</b><br>「この砂時計が落ちるまで、パパとお話しするね」。はじめは1分くらいから。</li>
-      <li><b>待つ間にすることを用意する</b><br>シールやお絵かきなど、ひとりでできる物をわたしておきます。</li>
-    </ul>
+    <div class="pre">
+      <div><b>話す前に、先に少し関わる</b><p class="nt">1〜2分、ひざにのせて話を聞きます。</p></div>
+      <div><b>終わりが分かるように伝える</b><p class="sq">「砂時計が落ちるまで、パパとお話しするね」</p><p class="nt">はじめは1分くらいから。</p></div>
+      <div><b>待つ間にすることを用意する</b><p class="nt">シールやお絵かきなど、ひとりでできる物を。</p></div>
+    </div>
 
     <h3>その場での関わり方</h3>
-    <div class="tips">
-      <div><span class="n">1</span><img class="tipimg" src="chumoku-tip-2.webp" alt="男の子がお母さんの肩をトントンとたたき、お母さんが振り向く" width="320" height="320" loading="lazy"><div><b>困らない呼び方を教える</b>「お話ししたいときは、トントンしてね」。できたら、はじめのうちはすぐに振り向きます。</div></div>
-      <div><span class="n">2</span><img class="tipimg" src="chumoku-tip-4.webp" alt="お母さんがしゃがんで、男の子と指きりで約束する" width="320" height="320" loading="lazy"><div><b>目を合わせて、短く約束する</b>「聞きたいな。これだけ話したら、聞くね」。声だけの「待って」より、伝わりやすくなります。</div></div>
-      <div><span class="n">3</span><img class="tipimg" src="chumoku-tip-1.webp" alt="遊んでいる男の子に、お母さんが笑顔で声をかける" width="320" height="320" loading="lazy"><div><b>少しでも待てたら、約束どおり聞く</b>「待っててくれてありがとう。なあに？」。10秒でも待てたら、大成功です。</div></div>
+    <div class="tips sc">
+      <div><span class="n">1</span><img class="tipimg" src="chumoku-tip-2.webp" alt="男の子がお母さんの肩をトントンとたたき、お母さんが振り向く" width="320" height="320" loading="lazy"><div><b>困らない呼び方を教える</b><p class="sq">「お話ししたいときは、トントンしてね」</p><p class="nt">できたら、すぐに振り向きます。</p></div></div>
+      <div><span class="n">2</span><img class="tipimg" src="chumoku-tip-4.webp" alt="お母さんがしゃがんで、男の子と指きりで約束する" width="320" height="320" loading="lazy"><div><b>目を合わせて、短く約束する</b><p class="sq">「これだけ話したら、聞くね」</p><p class="nt">声だけの「待って」より伝わりやすくなります。</p></div></div>
+      <div><span class="n">3</span><img class="tipimg" src="chumoku-tip-1.webp" alt="遊んでいる男の子に、お母さんが笑顔で声をかける" width="320" height="320" loading="lazy"><div><b>少しでも待てたら、約束どおり聞く</b><p class="sq">「待っててくれてありがとう。なあに？」</p><p class="nt">10秒でも待てたら、大成功です。</p></div></div>
     </div>
     <p>大事な話は、寝たあとやメモ、メッセージで。全部を子どもの前で話そうとしなくても大丈夫です。</p>
 
@@ -747,7 +756,7 @@ if ($('q')) $('q').addEventListener('input', () => {
 });
 if ($('results')) $('results').addEventListener('click', e => { const a = e.target.closest('[data-term]'); if (a) pendingTerm = a.dataset.term; });
 
-const BX_SEL = 'h1,h2,h3,h4,p,li,summary,.say,.opts button,.zz b,.ttl small,.key b,#nextTitle';
+const BX_SEL = 'h1,h2,h3,h4,p,li,summary,.say,.opts button,.zz b,.ttl small,.key b,.pre b,.tips.sc b,#nextTitle';
 const bx = root => { if (!window.budouxJa) return; root.querySelectorAll(BX_SEL).forEach(el => { if (el.dataset.bx || el.closest('.fb')) return; try { window.budouxJa.applyToElement(el); el.dataset.bx = '1'; } catch (e) {} }); };
 { const rt = renderTop; renderTop = function () { rt(); if ($('cards')) bx($('cards')); }; }
 renderTop(); renderGlossary(); route(); bx(document);

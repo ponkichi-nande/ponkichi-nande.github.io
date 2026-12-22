@@ -387,6 +387,15 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 /* 場面ページの「理由」：言葉の途中で改行しない（改行してよい所に <wbr> を入れる） */
 .L3 .scenes.why p,.L3 .scenes.why small{word-break:keep-all;line-break:strict;overflow-wrap:anywhere;text-wrap:wrap}
 .scenes.why small{display:block;color:var(--sub);font-size:14px;margin-top:2px}
+/* 場面ページの「前もって」「その場で」：題・せりふ・ひとことに分ける */
+.pre{display:grid;gap:14px;margin:14px 0}
+.pre>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.pre b,.tips.sc b{display:block;font-family:"Zen Maru Gothic",sans-serif;line-height:1.5;margin:0}
+.L3 .pre p,.L3 .tips.sc p{margin:0;line-height:1.6}
+.L3 .pre .sq,.L3 .tips.sc .sq{display:table;background:var(--tealbg);border-radius:10px;padding:6px 12px;margin-top:8px}
+.L3 .pre .nt,.L3 .tips.sc .nt{color:var(--sub);font-size:14px;margin-top:8px}
+.L3 .pre b,.L3 .tips.sc b{word-break:keep-all;overflow-wrap:anywhere;text-wrap:wrap}
+.tips.sc{gap:14px}
 .mls{display:grid;gap:10px}
 .mls .morelink{margin:0}
 /* トップ：場面からえらぶ（12/22） */
@@ -443,17 +452,17 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
     <p>足を痛がる、歩き方がいつもとちがう、急に歩きたがらなくなった。そんなときは、くつや足を見て、気になれば小児科などに相談してください。</p>
 
     <h3>前もってできること</h3>
-    <ul>
-      <li><b>下ろす前に、どこから歩くかを伝える</b><br>「電車は混んでいるから抱っこ。駅を出たら歩こうね」。抱っこの理由と終わりが分かると、気持ちの準備がしやすくなります。</li>
-      <li><b>歩く道のりを短くする</b><br>最初は園の門の前だけでも十分です。歩けたら、少しずつのばします。</li>
-      <li><b>歩きたくなる役目を用意する</b><br>「赤い車を見つけたら教えてね」「門のところまで案内してくれる？」</li>
-    </ul>
+    <div class="pre">
+      <div><b>どこから歩くか、先に伝える</b><p class="sq">「駅を出たら歩こうね」</p><p class="nt">終わりが分かると、準備しやすくなります。</p></div>
+      <div><b>歩く道のりを短くする</b><p class="sq">「門の前だけ、歩いてみよう」</p><p class="nt">歩けたら、少しずつのばします。</p></div>
+      <div><b>歩きたくなる役目を用意する</b><p class="sq">「赤い車、見つけたら教えてね」</p></div>
+    </div>
 
     <h3>その場での関わり方</h3>
-    <div class="tips">
-      <div><span class="n">1</span><img class="tipimg" src="hoshii-tip-3.webp" alt="座って泣く男の子のそばで、お母さんがしゃがんでおだやかに待つ" width="320" height="320" loading="lazy"><div><b>安全な場所で、気持ちを短く言葉にする</b>車が通る道なら、まず抱えて端へ。それから「抱っこがよかったね」と一言そえます。</div></div>
-      <div><span class="n">2</span><img class="tipimg" src="nigetai-tip-2.webp" alt="お母さんがしゃがんで、男の子と両手をつなぐ" width="320" height="320" loading="lazy"><div><b>すぐ近くの目標まで、いっしょに歩く</b>「あの電柱まで、手をつないで行こう」。着いたら「ここまで歩けたね」と、できたことをすぐ伝えます。</div></div>
-      <div><span class="n">3</span><img class="tipimg" src="kankaku-tip-3.webp" alt="お母さんが、くまのぬいぐるみを持った男の子を抱きよせる" width="320" height="320" loading="lazy"><div><b>抱っこするなら、伝えられたときに</b>「抱っこして」と言えたら、「教えてくれてありがとう」と応えます。まだ言葉がむずかしい子は、両手をのばすだけでも十分です。</div></div>
+    <div class="tips sc">
+      <div><span class="n">1</span><img class="tipimg" src="hoshii-tip-3.webp" alt="座って泣く男の子のそばで、お母さんがしゃがんでおだやかに待つ" width="320" height="320" loading="lazy"><div><b>安全な場所で、気持ちを言葉にする</b><p class="sq">「抱っこがよかったね」</p><p class="nt">車が通る道なら、まず抱えて端へ。</p></div></div>
+      <div><span class="n">2</span><img class="tipimg" src="nigetai-tip-2.webp" alt="お母さんがしゃがんで、男の子と両手をつなぐ" width="320" height="320" loading="lazy"><div><b>近くの目標まで、いっしょに歩く</b><p class="sq">「あの電柱まで、手をつないで行こう」</p><p class="nt">着いたら「ここまで歩けたね」とすぐ伝えます。</p></div></div>
+      <div><span class="n">3</span><img class="tipimg" src="kankaku-tip-3.webp" alt="お母さんが、くまのぬいぐるみを持った男の子を抱きよせる" width="320" height="320" loading="lazy"><div><b>抱っこするなら、伝えられたときに</b><p class="sq">「『抱っこして』って言えたね」</p><p class="nt">言葉がむずかしい子は、両手をのばすだけで十分です。</p></div></div>
     </div>
     <p>急いでいる朝は、抱っこで行く日があっても大丈夫。練習は、時間によゆうのある帰り道や休みの日だけでもかまいません。</p>
 
@@ -755,7 +764,7 @@ if ($('q')) $('q').addEventListener('input', () => {
 });
 if ($('results')) $('results').addEventListener('click', e => { const a = e.target.closest('[data-term]'); if (a) pendingTerm = a.dataset.term; });
 
-const BX_SEL = 'h1,h2,h3,h4,p,li,summary,.say,.opts button,.zz b,.ttl small,.key b,#nextTitle';
+const BX_SEL = 'h1,h2,h3,h4,p,li,summary,.say,.opts button,.zz b,.ttl small,.key b,.pre b,.tips.sc b,#nextTitle';
 const bx = root => { if (!window.budouxJa) return; root.querySelectorAll(BX_SEL).forEach(el => { if (el.dataset.bx || el.closest('.fb')) return; try { window.budouxJa.applyToElement(el); el.dataset.bx = '1'; } catch (e) {} }); };
 { const rt = renderTop; renderTop = function () { rt(); if ($('cards')) bx($('cards')); }; }
 renderTop(); renderGlossary(); route(); bx(document);

@@ -383,6 +383,22 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .tips .tipimg{width:96px;height:96px;border-radius:12px;grid-column:1;grid-row:1}
 .tips .n{position:absolute;left:-11px;top:-11px;width:28px;height:28px;font-size:14px;box-shadow:0 1px 3px rgba(0,0,0,.2)}
 .tips>div>div{grid-column:2;grid-row:1}
+.headimg.headsm{width:min(100%,300px);height:auto}
+/* 場面ページの「理由」：言葉の途中で改行しない（改行してよい所に <wbr> を入れる） */
+.L3 .scenes.why p,.L3 .scenes.why small{word-break:keep-all;line-break:strict;overflow-wrap:anywhere;text-wrap:wrap}
+.scenes.why small{display:block;color:var(--sub);font-size:14px;margin-top:2px}
+/* 場面ページの「前もって」「その場で」：題・せりふ・ひとことに分ける */
+.pre{display:grid;gap:14px;margin:14px 0}
+.pre>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.pre b,.tips.sc b{display:block;font-family:"Zen Maru Gothic",sans-serif;line-height:1.5;margin:0}
+.pre>.im{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:start}
+.preimg{width:110px;height:110px;border-radius:12px;display:block}
+.L3 .pre p,.L3 .tips.sc p{margin:0;line-height:1.6}
+.L3 .pre .sq,.L3 .tips.sc .sq{display:table;background:var(--tealbg);border-radius:10px;padding:6px 12px;margin-top:8px}
+.L3 .pre .nt,.L3 .tips.sc .nt{color:var(--sub);font-size:14px;margin-top:8px}
+.L3 .pre b,.L3 .tips.sc b{word-break:keep-all;overflow-wrap:anywhere;text-wrap:wrap}
+.mls{display:grid;gap:10px}
+.mls .morelink{margin:0}
 /* トップ：場面からえらぶ（12/22） */
 .erabu{padding-bottom:0}
 .erabu h2,.mokh{margin:0 0 16px}
@@ -390,8 +406,9 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .pick a{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);color:var(--ink);text-decoration:none;font-weight:700;line-height:1.5}
 .pick img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
 .pick span{padding:10px 14px 12px;word-break:auto-phrase}
+.pick a.wide{grid-column:1/-1;flex-direction:row;align-items:center}.pick .wide img{width:calc((100% - 28px)/3)}.pick .wide span{padding:14px 20px;font-size:18px}.pick .wide em{display:block;font-style:normal;font-weight:400;font-size:16px;line-height:1.7;margin-top:6px}.pick .wide small{display:block;color:var(--teal);font-size:14px}
 .pick a:hover{border-color:var(--teal)}.pick a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-@media(max-width:760px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}.hero img.hi{max-width:270px}}
+@media(max-width:760px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}.pick .wide img{width:calc((100% - 10px)/2)}.pick .wide span{padding:10px 12px;font-size:16px}.pick .wide em{display:none}.hero img.hi{max-width:270px}}
 </style>
 <script data-goatcounter="https://ponkichi-nande.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js" onload="typeof gcCount==='function'&&gcCount()"></script>
 </head>
@@ -415,6 +432,7 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
   <div class="wrap">
     <h2>気になるのは、どの場面？</h2>
     <div class="pick">
+      <a class="wide" href="/scene-aruku/"><img src="scene-aruku.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「歩きたくない！」と座り込む<em>抱っこから下ろすと、泣いて動かない。理由の見分け方と、関わり方を紹介します。</em></span></a>
       <a href="/ch1/"><img src="scene-omukae.webp" alt="" width="320" height="320"><span>公園から帰らない</span></a>
       <a href="/more-hoshii/"><img src="scene-super.webp" alt="" width="320" height="320"><span>お店で「買って！」と泣く</span></a>
       <a href="/more-nigetai/"><img src="scene-n-katazuke.webp" alt="" width="320" height="320"><span>片付けない</span></a>
@@ -724,6 +742,73 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 <!-- ========== 用語集 ========== -->
 
 <!-- ========== もっと知りたい人へ（別ページ） ========== -->
+<!-- ========== 場面ごとのページ ========== -->
+<section class="view ch more" id="v-scene-aruku" hidden>
+  <div class="band"><div class="text">
+    <a class="nb" href="/#erabu">← 場面をえらぶ</a>
+    <div class="ttl"><span class="kw">抱っこから下ろすと泣く・道で座り込む</span><h2>「歩きたくない！」</h2><small>場面から考える・約3分</small></div>
+    <img class="headimg" src="scene-aruku.webp" alt="道で座り込み、腕を組んで泣いている男の子と、しゃがんで手を差し出す困った顔のお母さん。" width="1152" height="864">
+    <p class="learn"><b>このページでわかること</b>「歩きたくない！」の理由の見分け方と、前もってできること、その場での関わり方。</p>
+
+    <div class="scene"><span class="tag">よくある場面</span>
+      <p>朝、保育園へ向かう電車は満員。人にぶつかるとあぶないので、お母さんはぽんくんをずっと抱っこしていました。</p>
+      <p>駅を出て、人が少ない道まで来たので、ぽんくんを下ろしました。「ここからは歩こうね」</p>
+      <p>するとぽんくんは「歩きたくない！」と泣いて、その場に座り込みました。時間はないし、腕はもう限界です。</p>
+    </div>
+
+    <h3>どんな理由が考えられる？</h3>
+    <p>同じ「歩きたくない！」でも、理由は子どもによって、その日によってちがいます。2つ以上重なることもあります。</p>
+    <div class="scenes why">
+      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>ほしい</b>もっと<wbr>抱っこして<wbr>ほしい<small>抱っこに<wbr>戻ると、<wbr>すぐ泣きやむ</small></p></div>
+      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>注目</b>こっちを<wbr>見て<wbr>ほしい<small>話しながら<wbr>手を<wbr>つなぐと、<wbr>歩けることがある</small></p></div>
+      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>逃げたい</b>歩くと<wbr>疲れる、<wbr>園に行きたくない<small>帰り道なら、<wbr>歩ける<wbr>日もある</small></p></div>
+      <div><img src="icon-sense.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>感覚</b>くっついて<wbr>いると<wbr>落ち着く<small>眠いときや、<wbr>不安な<wbr>ときに多い</small></p></div>
+    </div>
+    <p>手がかりは、<mark>「いつ起きるか」と「何があると落ち着くか」</mark>です。行きと帰り、眠い日と元気な日でくらべてみると、見えやすくなります。</p>
+    <p>足を痛がる、歩き方がいつもとちがう、急に歩きたがらなくなった。そんなときは、くつや足を見て、気になれば小児科などに相談してください。</p>
+
+    <h3>前もってできること</h3>
+    <div class="pre">
+      <div class="im"><img class="preimg" src="aruku-pre-1.webp" alt="駅の改札の前で、お母さんが男の子を抱っこして、行き先を指さしながら話す" width="330" height="330" loading="lazy"><div><b>どこから歩くか、先に伝える</b><p class="sq">「駅を出たら歩こうね」</p><p class="nt">終わりが分かると、準備しやすくなります。</p></div></div>
+      <div class="im"><img class="preimg" src="aruku-pre-2.webp" alt="保育園の門の前を、お母さんと男の子が手をつないで笑顔で歩く" width="330" height="330" loading="lazy"><div><b>歩く道のりを短くする</b><p class="sq">「門の前だけ、歩いてみよう」</p><p class="nt">歩けたら、少しずつのばします。</p></div></div>
+      <div class="im"><img class="preimg" src="aruku-pre-3.webp" alt="歩道でお母さんと手をつなぎ、男の子が赤い車を見つけて指さす" width="330" height="330" loading="lazy"><div><b>歩きたくなる役目を用意する</b><p class="sq">「赤い車、見つけたら教えてね」</p></div></div>
+    </div>
+
+    <h3>その場での関わり方</h3>
+    <div class="tips sc">
+      <div><span class="n">1</span><img class="tipimg" src="hoshii-tip-3.webp" alt="座って泣く男の子のそばで、お母さんがしゃがんでおだやかに待つ" width="320" height="320" loading="lazy"><div><b>安全な場所で、気持ちを言葉にする</b><p class="sq">「抱っこがよかったね」</p><p class="nt">車が通る道なら、まず抱えて端へ。</p></div></div>
+      <div><span class="n">2</span><img class="tipimg" src="nigetai-tip-2.webp" alt="お母さんがしゃがんで、男の子と両手をつなぐ" width="320" height="320" loading="lazy"><div><b>近くの目標まで、いっしょに歩く</b><p class="sq">「あの電柱まで、手をつないで行こう」</p><p class="nt">着いたら「ここまで歩けたね」とすぐ伝えます。</p></div></div>
+      <div><span class="n">3</span><img class="tipimg" src="kankaku-tip-3.webp" alt="お母さんが、くまのぬいぐるみを持った男の子を抱きよせる" width="320" height="320" loading="lazy"><div><b>抱っこするなら、伝えられたときに</b><p class="sq">「『抱っこして』って言えたね」</p><p class="nt">言葉がむずかしい子は、両手をのばすだけで十分です。</p></div></div>
+    </div>
+    <p>急いでいる朝は、抱っこで行く日があっても大丈夫。練習は、時間によゆうのある帰り道や休みの日だけでもかまいません。</p>
+
+    <details>
+      <summary>反対に「自分で歩く！」と言うときは？</summary>
+      <p>急いで抱っこすると「自分で歩く！」と怒る。これは「自分でやりたい」という「ほしい」かもしれません。</p>
+      <p>「門までは歩く、階段は抱っこ」のように、自分で歩ける所を先に決めておくのもひとつの方法です。</p>
+    </details>
+    <details>
+      <summary>抱っこすると、くせになる？</summary>
+      <p>抱っこそのものは、悪いことではありません。ただ、「泣いたら抱っこ」がくり返されると、次も泣いて伝えやすくなります。</p>
+      <p>抱っこを減らすより、「泣く」を「抱っこして」に変えていく、と考えてみてください。</p>
+    </details>
+
+    <div class="key"><img class="pk" src="pk-idea.webp" alt="" width="325" height="400"><div><b>ぽんきちの「このページのまとめ」</b><ul>
+      <li>「いつ起きるか」「何があると落ち着くか」で理由を考える</li>
+      <li>下ろす前に、どこから歩くかを伝えておく</li>
+      <li>近くの目標まで歩けたら、すぐに伝える</li>
+    </ul></div></div>
+
+    <h3>理由から、もっとくわしく</h3>
+    <div class="mls">
+    <a class="morelink" href="/more-hoshii/"><small>もっと知りたい人へ</small><b>「ほしい」から起きる行動</b><span>→</span></a>
+    <a class="morelink" href="/more-chumoku/"><small>もっと知りたい人へ</small><b>「注目」から起きる行動</b><span>→</span></a>
+    <a class="morelink" href="/more-nigetai/"><small>もっと知りたい人へ</small><b>「逃げたい」から起きる行動</b><span>→</span></a>
+    <a class="morelink" href="/more-kankaku/"><small>もっと知りたい人へ</small><b>「感覚」から起きる行動</b><span>→</span></a>
+    </div>
+  </div></div>
+</section>
+
 <section class="view ch more" id="v-more-kiroku" hidden>
   <div class="band"><div class="text">
     <a class="nb" href="/ch2/">← 第2章にもどる</a>
@@ -1176,7 +1261,7 @@ function showPop(btn) {
 
 // 画面の切り替え
 let pendingTerm = null;
-const MORE = [{id:'more-kiroku', t:'記録してみよう'}, {id:'more-rekishi', t:'応用行動分析ってどこから来たの？'}, {id:'more-hoshii', t:'「ほしい」から起きる行動'}, {id:'more-chumoku', t:'「注目」から起きる行動'}, {id:'more-nigetai', t:'「逃げたい」から起きる行動'}, {id:'more-kankaku', t:'「感覚」から起きる行動'}];
+const MORE = [{id:'more-kiroku', t:'記録してみよう'}, {id:'more-rekishi', t:'応用行動分析ってどこから来たの？'}, {id:'more-hoshii', t:'「ほしい」から起きる行動'}, {id:'more-chumoku', t:'「注目」から起きる行動'}, {id:'more-nigetai', t:'「逃げたい」から起きる行動'}, {id:'more-kankaku', t:'「感覚」から起きる行動'}, {id:'scene-aruku', t:'「歩きたくない！」'}];
 function route() {
   const h = document.body.dataset.page || '';
   if (!h) { const o = location.hash.slice(1); if (o && o !== 'mokuji' && o !== 'erabu' && (CH.some(c => c.id === o) || o === 'yougo' || MORE.some(m => m.id === o))) { location.replace('/' + o + '/'); return; } }
@@ -1330,7 +1415,7 @@ if ($('q')) $('q').addEventListener('input', () => {
 });
 if ($('results')) $('results').addEventListener('click', e => { const a = e.target.closest('[data-term]'); if (a) pendingTerm = a.dataset.term; });
 
-const BX_SEL = 'h1,h2,h3,h4,p,li,summary,.say,.opts button,.zz b,.ttl small,.key b,#nextTitle';
+const BX_SEL = 'h1,h2,h3,h4,p,li,summary,.say,.opts button,.zz b,.ttl small,.key b,.pre b,.tips.sc b,#nextTitle';
 const bx = root => { if (!window.budouxJa) return; root.querySelectorAll(BX_SEL).forEach(el => { if (el.dataset.bx || el.closest('.fb')) return; try { window.budouxJa.applyToElement(el); el.dataset.bx = '1'; } catch (e) {} }); };
 { const rt = renderTop; renderTop = function () { rt(); if ($('cards')) bx($('cards')); }; }
 renderTop(); renderGlossary(); route(); bx(document);
@@ -1349,7 +1434,7 @@ document.querySelectorAll('.guide img').forEach(g=>g.addEventListener('click',()
 // PC: 右に「この章の内容」
 document.querySelectorAll('.ch .band>.text').forEach(t=>{
  const items=[];[...t.children].forEach(el=>{let n='';
-  if(el.matches('.key'))n='この章のまとめ';else if(el.matches('.scene'))n='よくある場面';else if(el.matches('.quiz'))n='考えてみよう';
+  if(el.matches('.key'))n=(t.closest('.more')?'このページのまとめ':'この章のまとめ');else if(el.matches('.scene'))n='よくある場面';else if(el.matches('.quiz'))n='考えてみよう';
   else if(el.matches('.zzs'))n='きっかけ・行動・その後';else if(el.matches('h3'))n=el.textContent;else if(el.matches('.try'))n=(el.querySelector('h3')||{}).textContent||'やってみよう';
   else if(el.matches('details'))n=el.querySelector('summary').textContent.replace('もっと詳しく：','詳しく：');
   if(n)items.push([n,el])});

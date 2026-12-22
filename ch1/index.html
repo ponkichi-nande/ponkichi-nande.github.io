@@ -384,6 +384,22 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .tips .tipimg{width:96px;height:96px;border-radius:12px;grid-column:1;grid-row:1}
 .tips .n{position:absolute;left:-11px;top:-11px;width:28px;height:28px;font-size:14px;box-shadow:0 1px 3px rgba(0,0,0,.2)}
 .tips>div>div{grid-column:2;grid-row:1}
+.headimg.headsm{width:min(100%,300px);height:auto}
+/* 場面ページの「理由」：言葉の途中で改行しない（改行してよい所に <wbr> を入れる） */
+.L3 .scenes.why p,.L3 .scenes.why small{word-break:keep-all;line-break:strict;overflow-wrap:anywhere;text-wrap:wrap}
+.scenes.why small{display:block;color:var(--sub);font-size:14px;margin-top:2px}
+/* 場面ページの「前もって」「その場で」：題・せりふ・ひとことに分ける */
+.pre{display:grid;gap:14px;margin:14px 0}
+.pre>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.pre b,.tips.sc b{display:block;font-family:"Zen Maru Gothic",sans-serif;line-height:1.5;margin:0}
+.pre>.im{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:start}
+.preimg{width:110px;height:110px;border-radius:12px;display:block}
+.L3 .pre p,.L3 .tips.sc p{margin:0;line-height:1.6}
+.L3 .pre .sq,.L3 .tips.sc .sq{display:table;background:var(--tealbg);border-radius:10px;padding:6px 12px;margin-top:8px}
+.L3 .pre .nt,.L3 .tips.sc .nt{color:var(--sub);font-size:14px;margin-top:8px}
+.L3 .pre b,.L3 .tips.sc b{word-break:keep-all;overflow-wrap:anywhere;text-wrap:wrap}
+.mls{display:grid;gap:10px}
+.mls .morelink{margin:0}
 /* トップ：場面からえらぶ（12/22） */
 .erabu{padding-bottom:0}
 .erabu h2,.mokh{margin:0 0 16px}
@@ -391,8 +407,9 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .pick a{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);color:var(--ink);text-decoration:none;font-weight:700;line-height:1.5}
 .pick img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
 .pick span{padding:10px 14px 12px;word-break:auto-phrase}
+.pick a.wide{grid-column:1/-1;flex-direction:row;align-items:center}.pick .wide img{width:calc((100% - 28px)/3)}.pick .wide span{padding:14px 20px;font-size:18px}.pick .wide em{display:block;font-style:normal;font-weight:400;font-size:16px;line-height:1.7;margin-top:6px}.pick .wide small{display:block;color:var(--teal);font-size:14px}
 .pick a:hover{border-color:var(--teal)}.pick a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-@media(max-width:760px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}.hero img.hi{max-width:270px}}
+@media(max-width:760px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}.pick .wide img{width:calc((100% - 10px)/2)}.pick .wide span{padding:10px 12px;font-size:16px}.pick .wide em{display:none}.hero img.hi{max-width:270px}}
 </style>
 <script data-goatcounter="https://ponkichi-nande.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js" onload="typeof gcCount==='function'&&gcCount()"></script>
 </head>
@@ -453,6 +470,8 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 <!-- ========== 用語集 ========== -->
 
 <!-- ========== もっと知りたい人へ（別ページ） ========== -->
+<!-- ========== 場面ごとのページ ========== -->
+
 
 
 
@@ -566,7 +585,7 @@ function showPop(btn) {
 
 // 画面の切り替え
 let pendingTerm = null;
-const MORE = [{id:'more-kiroku', t:'記録してみよう'}, {id:'more-rekishi', t:'応用行動分析ってどこから来たの？'}, {id:'more-hoshii', t:'「ほしい」から起きる行動'}, {id:'more-chumoku', t:'「注目」から起きる行動'}, {id:'more-nigetai', t:'「逃げたい」から起きる行動'}, {id:'more-kankaku', t:'「感覚」から起きる行動'}];
+const MORE = [{id:'more-kiroku', t:'記録してみよう'}, {id:'more-rekishi', t:'応用行動分析ってどこから来たの？'}, {id:'more-hoshii', t:'「ほしい」から起きる行動'}, {id:'more-chumoku', t:'「注目」から起きる行動'}, {id:'more-nigetai', t:'「逃げたい」から起きる行動'}, {id:'more-kankaku', t:'「感覚」から起きる行動'}, {id:'scene-aruku', t:'「歩きたくない！」'}];
 function route() {
   const h = document.body.dataset.page || '';
   if (!h) { const o = location.hash.slice(1); if (o && o !== 'mokuji' && o !== 'erabu' && (CH.some(c => c.id === o) || o === 'yougo' || MORE.some(m => m.id === o))) { location.replace('/' + o + '/'); return; } }
@@ -720,7 +739,7 @@ if ($('q')) $('q').addEventListener('input', () => {
 });
 if ($('results')) $('results').addEventListener('click', e => { const a = e.target.closest('[data-term]'); if (a) pendingTerm = a.dataset.term; });
 
-const BX_SEL = 'h1,h2,h3,h4,p,li,summary,.say,.opts button,.zz b,.ttl small,.key b,#nextTitle';
+const BX_SEL = 'h1,h2,h3,h4,p,li,summary,.say,.opts button,.zz b,.ttl small,.key b,.pre b,.tips.sc b,#nextTitle';
 const bx = root => { if (!window.budouxJa) return; root.querySelectorAll(BX_SEL).forEach(el => { if (el.dataset.bx || el.closest('.fb')) return; try { window.budouxJa.applyToElement(el); el.dataset.bx = '1'; } catch (e) {} }); };
 { const rt = renderTop; renderTop = function () { rt(); if ($('cards')) bx($('cards')); }; }
 renderTop(); renderGlossary(); route(); bx(document);
@@ -739,7 +758,7 @@ document.querySelectorAll('.guide img').forEach(g=>g.addEventListener('click',()
 // PC: 右に「この章の内容」
 document.querySelectorAll('.ch .band>.text').forEach(t=>{
  const items=[];[...t.children].forEach(el=>{let n='';
-  if(el.matches('.key'))n='この章のまとめ';else if(el.matches('.scene'))n='よくある場面';else if(el.matches('.quiz'))n='考えてみよう';
+  if(el.matches('.key'))n=(t.closest('.more')?'このページのまとめ':'この章のまとめ');else if(el.matches('.scene'))n='よくある場面';else if(el.matches('.quiz'))n='考えてみよう';
   else if(el.matches('.zzs'))n='きっかけ・行動・その後';else if(el.matches('h3'))n=el.textContent;else if(el.matches('.try'))n=(el.querySelector('h3')||{}).textContent||'やってみよう';
   else if(el.matches('details'))n=el.querySelector('summary').textContent.replace('もっと詳しく：','詳しく：');
   if(n)items.push([n,el])});

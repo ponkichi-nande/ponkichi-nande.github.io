@@ -423,6 +423,12 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .pick img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
 .pick span{padding:10px 14px 12px;word-break:auto-phrase}
 .pick .wide small{display:block;color:var(--teal);font-weight:700;font-size:14px}
+.sagasu{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-size:15px;font-weight:700;color:var(--teal);background:var(--card);border:1px solid var(--line);border-radius:999px;min-height:44px;padding:6px 16px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--teal);color:var(--bg);border-color:var(--teal)}
+.chips button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.pick a[hidden]{display:none}.sqn{margin:0 0 14px}
 .pick a:hover{border-color:var(--teal)}.pick a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 @media(max-width:900px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}}@media(max-width:760px){.hero img.hi{max-width:270px}}
 </style>
@@ -447,19 +453,24 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 <section class="band erabu" id="erabu">
   <div class="wrap">
     <h2>気になるのは、どの場面？</h2>
+    <div class="sagasu">
+      <label class="search"><span hidden>場面をさがす</span><input id="sq" type="search" placeholder="場面をさがす（例：着替え、外食）" autocomplete="off"></label>
+      <div class="chips" id="sqChips"><button type="button">朝</button><button type="button">ごはん</button><button type="button">おでかけ</button><button type="button">夜</button></div>
+    </div>
+    <p class="sqn" id="sqNone" role="status" hidden></p>
     <div class="pick">
-      <a class="wide" href="/scene-suwaru/"><img src="scene-suwaru.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「座っててね」…すぐ立つ</span></a>
-      <a class="wide" href="/scene-neenee/"><img src="scene-neenee.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「ねえねえ！」と話に割りこむ</span></a>
-      <a class="wide" href="/scene-nenai/"><img src="scene-nenai.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「まだ寝ない！」と走り回る</span></a>
-      <a class="wide" href="/scene-iranai/"><img src="scene-iranai.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「もういらない」…「食べる！」</span></a>
-      <a class="wide" href="/scene-kigae/"><img src="scene-kigae.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「この服、イヤ！」と着替えない</span></a>
-      <a class="wide" href="/scene-aruku/"><img src="scene-aruku.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「歩きたくない！」と座り込む</span></a>
-      <a href="/ch1/"><img src="scene-omukae.webp" alt="" width="320" height="320"><span>公園から帰らない</span></a>
-      <a href="/more-hoshii/"><img src="scene-super.webp" alt="" width="320" height="320"><span>お店で「買って！」と泣く</span></a>
-      <a href="/more-nigetai/"><img src="scene-n-katazuke.webp" alt="" width="320" height="320"><span>片付けない</span></a>
-      <a href="/more-nigetai/"><img src="scene-n-hamigaki-2.webp" alt="" width="320" height="320"><span>歯みがきをいやがる</span></a>
-      <a href="/more-chumoku/"><img src="scene-c-imouto.webp" alt="" width="320" height="320"><span>わざと困ることをする</span></a>
-      <a href="/more-kankaku/"><img src="scene-k-kurukuru.webp" alt="" width="320" height="320"><span>指しゃぶり・くるくる回る</span></a>
+      <a data-k="外食 お店 レストラン ごはん 食事 おでかけ 待つ 待てない 立ち歩く 立ち歩き 立つ 着席 座らない 座れない 落ち着きがない じっとできない 病院 園 集まり" class="wide" href="/scene-suwaru/"><img src="scene-suwaru.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「座っててね」…すぐ立つ</span></a>
+      <a data-k="話しかける 割りこむ 会話 大声 大きな声 うるさい 待てない 待つ 電話 パパ お父さん 夜 家" class="wide" href="/scene-neenee/"><img src="scene-neenee.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「ねえねえ！」と話に割りこむ</span></a>
+      <a data-k="夜 寝る 寝ない 寝て ねない 寝かしつけ 眠い ねんね 布団 ふとん 暗い 走る 走り回る 興奮 家" class="wide" href="/scene-nenai/"><img src="scene-nenai.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「まだ寝ない！」と走り回る</span></a>
+      <a data-k="ごはん 食事 食べない 食べる 食べて たべない 残す 遊び食べ 偏食 好き嫌い 夜 夕ごはん 朝ごはん 家" class="wide" href="/scene-iranai/"><img src="scene-iranai.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「もういらない」…「食べる！」</span></a>
+      <a data-k="朝 着替え きがえ 着替えない 着ない 服 登園 支度 準備 保育園 幼稚園 イヤイヤ期 家" class="wide" href="/scene-kigae/"><img src="scene-kigae.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「この服、イヤ！」と着替えない</span></a>
+      <a data-k="朝 おでかけ 登園 抱っこ 歩かない あるかない 座り込む 散歩 道 保育園 幼稚園 帰り道 電車" class="wide" href="/scene-aruku/"><img src="scene-aruku.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「歩きたくない！」と座り込む</span></a>
+      <a data-k="おでかけ 公園 帰らない 帰りたくない 遊び 切り替え 泣く お迎え" href="/ch1/"><img src="scene-omukae.webp" alt="" width="320" height="320"><span>公園から帰らない</span></a>
+      <a data-k="おでかけ お店 スーパー 買い物 買って おもちゃ お菓子 おねだり 泣く かんしゃく" href="/more-hoshii/"><img src="scene-super.webp" alt="" width="320" height="320"><span>お店で「買って！」と泣く</span></a>
+      <a data-k="片付け 片づけ かたづけ おもちゃ 遊び 切り替え 家" href="/more-nigetai/"><img src="scene-n-katazuke.webp" alt="" width="320" height="320"><span>片付けない</span></a>
+      <a data-k="夜 朝 歯みがき 歯磨き はみがき 仕上げ磨き 口 家" href="/more-nigetai/"><img src="scene-n-hamigaki-2.webp" alt="" width="320" height="320"><span>歯みがきをいやがる</span></a>
+      <a data-k="わざと こぼす いたずら 妹 弟 きょうだい 兄弟 赤ちゃん 叩く かまって 気を引く 家" href="/more-chumoku/"><img src="scene-c-imouto.webp" alt="" width="320" height="320"><span>わざと困ることをする</span></a>
+      <a data-k="指しゃぶり 回る くるくる 爪かみ 跳ぶ ジャンプ くせ 感覚 触る 家" href="/more-kankaku/"><img src="scene-k-kurukuru.webp" alt="" width="320" height="320"><span>指しゃぶり・くるくる回る</span></a>
     </div>
     <p class="howto">同じ行動でも、理由は子どもによってちがいます。迷ったら<a href="/ch3/">4つの理由の見分け方</a>へ。</p>
   </div>
@@ -760,6 +771,23 @@ $('share').addEventListener('click', async () => {
   catch (e) { $('share').textContent = link; }
   setTimeout(() => { $('share').textContent = 'この章のリンクをコピー'; }, 3000);
 });
+
+// 場面をさがす
+if ($('sq')) {
+  const norm = t => t.toLowerCase().replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 96)).replace(/[\s　「」！？!?…、。・]/g, '');
+  const items = [...document.querySelectorAll('.pick a')].map(el => ({el, keys: el.dataset.k.split(' ').map(norm), label: norm(el.querySelector('span').textContent.replace('新しいページ', ''))}));
+  const chips = [...$('sqChips').children];
+  const find = () => {
+    const raw = $('sq').value.trim(), w = norm(raw);
+    let n = 0;
+    items.forEach(x => { const hit = !w || x.label.includes(w) || x.keys.some(k => k.includes(w) || (k.length > 1 && w.includes(k))); x.el.hidden = !hit; if (hit) n++; });
+    chips.forEach(c => c.setAttribute('aria-pressed', c.textContent === raw));
+    $('sqNone').hidden = !w || n > 0;
+    $('sqNone').textContent = $('sqNone').hidden ? '' : '「' + raw + '」の場面は、まだありません。短いことばや、別のことばでも試してみてください。';
+  };
+  $('sq').addEventListener('input', find);
+  chips.forEach(c => { c.setAttribute('aria-pressed', 'false'); c.addEventListener('click', () => { $('sq').value = $('sq').value.trim() === c.textContent ? '' : c.textContent; find(); }); });
+}
 
 // サイト内検索
 const INDEX = [

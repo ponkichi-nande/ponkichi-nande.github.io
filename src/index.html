@@ -417,13 +417,13 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 /* トップ：場面からえらぶ（12/22） */
 .erabu{padding-bottom:0}
 .erabu h2,.mokh{margin:0 0 16px}
-.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pick{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
 .pick a{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);color:var(--ink);text-decoration:none;font-weight:700;line-height:1.5}
 .pick img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
 .pick span{padding:10px 14px 12px;word-break:auto-phrase}
 .pick .wide small{display:block;color:var(--teal);font-weight:700;font-size:14px}
 .pick a:hover{border-color:var(--teal)}.pick a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-@media(max-width:760px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}.pick a.wide{grid-column:1/-1;flex-direction:row;align-items:center}.pick .wide img{width:calc((100% - 10px)/2)}.pick .wide span{padding:10px 12px;font-size:16px}.hero img.hi{max-width:270px}}
+@media(max-width:900px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}}@media(max-width:760px){.hero img.hi{max-width:270px}}
 </style>
 <script data-goatcounter="https://ponkichi-nande.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js" onload="typeof gcCount==='function'&&gcCount()"></script>
 </head>
@@ -447,6 +447,7 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
   <div class="wrap">
     <h2>気になるのは、どの場面？</h2>
     <div class="pick">
+      <a class="wide" href="/scene-nenai/"><img src="scene-nenai.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「まだ寝ない！」と走り回る</span></a>
       <a class="wide" href="/scene-iranai/"><img src="scene-iranai.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「もういらない」…「食べる！」</span></a>
       <a class="wide" href="/scene-kigae/"><img src="scene-kigae.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「この服、イヤ！」と着替えない</span></a>
       <a class="wide" href="/scene-aruku/"><img src="scene-aruku.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「歩きたくない！」と座り込む</span></a>
@@ -941,6 +942,65 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
   </div></div>
 </section>
 
+<section class="view ch more" id="v-scene-nenai" hidden>
+  <div class="band"><div class="text">
+    <a class="nb" href="/#erabu">← 場面をえらぶ</a>
+    <div class="ttl"><span class="kw">寝る前・電気を消すと走り回る</span><h2>「まだ寝ない！」</h2><small>場面から考える・約3分</small></div>
+    <img class="headimg" src="scene-nenai.webp" alt="夜の寝室で、パジャマの男の子が笑いながら走り回り、ふとんの横に座ったお母さんが困った顔で見ている" width="1152" height="864">
+    <p class="learn"><b>このページでわかること</b>寝る時間に元気になる理由の見分け方と、ふとんに入る前にできること、その場での関わり方。</p>
+
+    <div class="scene"><span class="tag">よくある場面</span>
+      <p>歯みがきも終わって、「おやすみ」と電気を消しました。そのとたん、ぽんくんはふとんから飛び出して、部屋を走り回ります。</p>
+      <p>「寝なさい！」と言うと、きゃっきゃと笑ってもっと走ります。気づけば、もう1時間たっていました。</p>
+    </div>
+
+    <h3>どんな理由が考えられる？</h3>
+    <p>理由は子どもによって、その日によってちがいます。<b>「これかな？」と思うものを押すと、関わり方が出ます。</b></p>
+    <div class="wys">
+      <details class="wy"><summary><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>ほしい</b>まだ<wbr>遊びたい、<wbr>もう1冊<wbr>読んで<wbr>ほしい<small>「あと1冊」が<wbr>かなうと、<wbr>落ち着く</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>「あと1冊」を先に決めて、読んだらおしまいにする。</li><li>「続きは明日ね」と伝えて、絵本を枕元に置く。</li></ul><a href="/more-hoshii/">「ほしい」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>注目</b>追いかけて<wbr>もらうのが<wbr>楽しい<small>「寝なさい！」と<wbr>言うほど、<wbr>笑って<wbr>走る</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>追いかけず、ふとんで静かに待つ。</li><li>ふとんに戻れたときに、ゆっくり話を聞く。</li></ul><a href="/more-chumoku/">「注目」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>逃げたい</b>暗いのが<wbr>こわい、<wbr>まだ眠くない<small>明かりが<wbr>少し<wbr>あると、<wbr>落ち着く</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>小さな明かりをつけておく。</li><li>眠くなさそうな日が続くなら、昼寝の長さや起きる時間を見直す。</li></ul><a href="/more-nigetai/">「逃げたい」をもっとくわしく</a></div></details>
+      <details class="wy"><summary><img src="icon-sense.webp" alt="" width="300" height="300" loading="lazy"><span class="wt" data-bx="1"><b>感覚</b>跳んだり<wbr>走ったりする<wbr>感じが<wbr>楽しい<small>声を<wbr>かけなくても、<wbr>ひとりで続ける</small></span><span class="op"></span></summary>
+        <div class="bd"><ul><li>体を動かす遊びは、夕方までにたっぷりする。</li><li>寝る前は、絵本など静かな遊びに変える。</li></ul><a href="/more-kankaku/">「感覚」をもっとくわしく</a></div></details>
+    </div>
+    <p>迷ったら、<mark>声をかけると増えるか</mark>を見てください。声をかけるほど笑って走るなら、「注目」かもしれません。</p>
+
+    <h3>前もってできること</h3>
+    <p class="hs">できそうなものを、1つから。</p>
+    <div class="pre">
+      <div class="im"><img class="preimg" src="nenai-pre-1.webp" alt="パジャマの男の子がふとんで、お母さんに絵本を読んでもらう" width="330" height="330" loading="lazy"><div><b>寝るまでの順番を、毎日同じにする</b><p class="sq">「歯みがき、トイレ、絵本、おやすみ」</p><p class="nt">絵や写真で貼っておくのもひとつの方法です。</p></div></div>
+      <div class="im"><img class="preimg" src="nenai-pre-2.webp" alt="お母さんが明かりを暗くし、男の子はふとんで目を閉じている" width="330" height="330" loading="lazy"><div><b>少しずつ、暗く静かに</b><p class="nt">テレビや動画は早めにおしまいにします。</p></div></div>
+      <div class="im"><img class="preimg" src="nenai-pre-3.webp" alt="昼の公園で、男の子が元気に走って遊ぶ" width="330" height="330" loading="lazy"><div><b>体を動かす遊びは、早い時間に</b><p class="nt">寝る前の「まだ動きたい」がへることがあります。</p></div></div>
+    </div>
+
+    <h3>その場での関わり方</h3>
+    <p class="hs">1から順に。</p>
+    <div class="tips sc">
+      <div><span class="n">1</span><img class="tipimg" src="nenai-tip-1.webp" alt="笑って走る男の子を追いかけず、お母さんがふとんの横で落ち着いて待つ" width="320" height="320" loading="lazy"><div><b>追いかけず、声は小さく短く</b><p class="sq">「おふとんで待ってるね」</p><p class="nt">ぶつかりそうな物はどけて、危ないときは止めます。</p></div></div>
+      <div><span class="n">2</span><img class="tipimg" src="nenai-tip-2.webp" alt="お母さんが絵本を1冊見せ、指を1本立てて男の子に伝える" width="320" height="320" loading="lazy"><div><b>「あと1つ」を決めて、おしまい</b><p class="sq">「あと1冊読んだら、電気を消すね」</p><p class="nt">言ったとおりに終わると、見通しが持てます。</p></div></div>
+      <div><span class="n">3</span><img class="tipimg" src="nenai-tip-3.webp" alt="小さな明かりのそばで、ふとんに入った男の子にお母さんがよりそう" width="320" height="320" loading="lazy"><div><b>ふとんに戻れたら、ゆっくり関わる</b><p class="sq">「今日、何が楽しかった？」</p><p class="nt">暗いのがこわい子には、小さな明かりを。</p></div></div>
+    </div>
+    <p>毎日うまくいかなくて当たり前です。順番を守れる日が少しずつ増えれば、十分です。</p>
+
+    <details>
+      <summary>「おばけが来るよ」は使わないほうがいい？</summary>
+      <p>その場では、ふとんに入るかもしれません。でも、夜や暗い部屋がもっとこわくなって、眠りにくくなることがあります。</p>
+      <p>こわがらせるより、「ふとんに入ったら、お話ししよう」と、ふとんの中の楽しみを伝えるほうがおすすめです。</p>
+    </details>
+
+    <p>昼寝が長い日や、起きた時間がおそい日は、まだ眠くないだけのこともあります。いびきがひどい、夜に何度も起きるなど、眠りで気になることが続くときは、小児科で相談してください。</p>
+
+    <div class="key"><img class="pk" src="pk-idea.webp" alt="" width="325" height="400"><div><b>ぽんきちの「このページのまとめ」</b><ul>
+      <li>声をかけると増えるかどうかを見る</li>
+      <li>寝るまでの順番を、毎日同じにする</li>
+      <li>ふとんに戻れたときに、ゆっくり関わる</li>
+    </ul></div></div>
+  </div></div>
+</section>
+
 <section class="view ch more" id="v-more-kiroku" hidden>
   <div class="band"><div class="text">
     <a class="nb" href="/ch2/">← 第2章にもどる</a>
@@ -1393,7 +1453,7 @@ function showPop(btn) {
 
 // 画面の切り替え
 let pendingTerm = null;
-const MORE = [{id:'more-kiroku', t:'記録してみよう'}, {id:'more-rekishi', t:'応用行動分析ってどこから来たの？'}, {id:'more-hoshii', t:'「ほしい」から起きる行動'}, {id:'more-chumoku', t:'「注目」から起きる行動'}, {id:'more-nigetai', t:'「逃げたい」から起きる行動'}, {id:'more-kankaku', t:'「感覚」から起きる行動'}, {id:'scene-aruku', t:'「歩きたくない！」'}, {id:'scene-kigae', t:'「この服、イヤ！」'}, {id:'scene-iranai', t:'「もういらない」…「食べる！」'}];
+const MORE = [{id:'more-kiroku', t:'記録してみよう'}, {id:'more-rekishi', t:'応用行動分析ってどこから来たの？'}, {id:'more-hoshii', t:'「ほしい」から起きる行動'}, {id:'more-chumoku', t:'「注目」から起きる行動'}, {id:'more-nigetai', t:'「逃げたい」から起きる行動'}, {id:'more-kankaku', t:'「感覚」から起きる行動'}, {id:'scene-aruku', t:'「歩きたくない！」'}, {id:'scene-kigae', t:'「この服、イヤ！」'}, {id:'scene-iranai', t:'「もういらない」…「食べる！」'}, {id:'scene-nenai', t:'「まだ寝ない！」'}];
 function route() {
   const h = document.body.dataset.page || '';
   if (!h) { const o = location.hash.slice(1); if (o && o !== 'mokuji' && o !== 'erabu' && (CH.some(c => c.id === o) || o === 'yougo' || MORE.some(m => m.id === o))) { location.replace('/' + o + '/'); return; } }

@@ -418,13 +418,13 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 /* トップ：場面からえらぶ（12/22） */
 .erabu{padding-bottom:0}
 .erabu h2,.mokh{margin:0 0 16px}
-.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pick{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
 .pick a{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);color:var(--ink);text-decoration:none;font-weight:700;line-height:1.5}
 .pick img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
 .pick span{padding:10px 14px 12px;word-break:auto-phrase}
 .pick .wide small{display:block;color:var(--teal);font-weight:700;font-size:14px}
 .pick a:hover{border-color:var(--teal)}.pick a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-@media(max-width:760px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}.pick a.wide{grid-column:1/-1;flex-direction:row;align-items:center}.pick .wide img{width:calc((100% - 10px)/2)}.pick .wide span{padding:10px 12px;font-size:16px}.hero img.hi{max-width:270px}}
+@media(max-width:900px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}}@media(max-width:760px){.hero img.hi{max-width:270px}}
 </style>
 <script data-goatcounter="https://ponkichi-nande.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js" onload="typeof gcCount==='function'&&gcCount()"></script>
 </head>
@@ -448,6 +448,7 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
   <div class="wrap">
     <h2>気になるのは、どの場面？</h2>
     <div class="pick">
+      <a class="wide" href="/scene-nenai/"><img src="scene-nenai.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「まだ寝ない！」と走り回る</span></a>
       <a class="wide" href="/scene-iranai/"><img src="scene-iranai.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「もういらない」…「食べる！」</span></a>
       <a class="wide" href="/scene-kigae/"><img src="scene-kigae.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「この服、イヤ！」と着替えない</span></a>
       <a class="wide" href="/scene-aruku/"><img src="scene-aruku.webp" alt="" width="1152" height="864"><span><small>新しいページ</small>「歩きたくない！」と座り込む</span></a>

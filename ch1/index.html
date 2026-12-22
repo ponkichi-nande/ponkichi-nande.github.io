@@ -399,6 +399,20 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .L3 .pre .nt,.L3 .tips.sc .nt{color:var(--sub);font-size:14px;margin-top:8px}
 .L3 .pre b,.L3 .tips.sc b{word-break:keep-all;overflow-wrap:anywhere;text-wrap:wrap}
 .L3 .hs{margin:-4px 0 0;color:var(--sub);font-size:15px}
+.wys{display:grid;gap:10px;margin:14px 0}
+.L3 details.wy{margin:0;padding:0;border-left:5px solid light-dark(#f2b27a,#a8683a);border-radius:12px}
+.wy summary{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 14px;cursor:pointer;list-style:none;font-weight:400;color:var(--ink);line-height:1.6}
+.wy summary::-webkit-details-marker{display:none}.wy summary::marker{content:""}.wy summary::before,.wy summary::after{content:none}
+.wy summary:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:10px}
+.wy img{width:84px;height:84px;display:block}
+.wy summary b{display:block;font-family:"Zen Maru Gothic",sans-serif;font-size:14px;color:var(--teal)}
+.wy summary small{display:block;color:var(--sub);font-size:14px;margin-top:2px}
+.L3 .wy summary .wt,.L3 .wy summary small{word-break:keep-all;line-break:strict;overflow-wrap:anywhere;text-wrap:wrap}
+.wy .op{font-size:13px;font-weight:700;color:var(--teal);background:var(--tealbg);border-radius:99px;padding:4px 10px;white-space:nowrap}
+.wy .op::after{content:"関わり方 ＋"}.wy[open] .op::after{content:"とじる"}
+.wy .bd{border-top:1px dashed var(--line);margin:0 14px;padding:12px 0 4px}
+.wy .bd ul{margin:0;padding-left:1.3em}.wy .bd li{margin:6px 0}.wy .bd a{display:inline-block;margin:8px 0 6px;font-size:15px}
+@media(max-width:480px){.wy summary{grid-template-columns:72px minmax(0,1fr)}.wy img{width:72px;height:72px}.wy .op{grid-column:2;justify-self:start}}
 .mls{display:grid;gap:10px}
 .mls .morelink{margin:0}
 /* トップ：場面からえらぶ（12/22） */
@@ -408,9 +422,9 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .pick a{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);color:var(--ink);text-decoration:none;font-weight:700;line-height:1.5}
 .pick img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
 .pick span{padding:10px 14px 12px;word-break:auto-phrase}
-.pick a.wide{grid-column:1/-1;flex-direction:row;align-items:center}.pick .wide img{width:calc((100% - 28px)/3)}.pick .wide span{padding:14px 20px;font-size:18px}.pick .wide em{display:block;font-style:normal;font-weight:400;font-size:16px;line-height:1.7;margin-top:6px}.pick .wide small{display:block;color:var(--teal);font-size:14px}
+.pick .wide small{display:block;color:var(--teal);font-weight:700;font-size:14px}
 .pick a:hover{border-color:var(--teal)}.pick a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-@media(max-width:760px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}.pick .wide img{width:calc((100% - 10px)/2)}.pick .wide span{padding:10px 12px;font-size:16px}.pick .wide em{display:none}.hero img.hi{max-width:270px}}
+@media(max-width:760px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}.pick a.wide{grid-column:1/-1;flex-direction:row;align-items:center}.pick .wide img{width:calc((100% - 10px)/2)}.pick .wide span{padding:10px 12px;font-size:16px}.hero img.hi{max-width:270px}}
 </style>
 <script data-goatcounter="https://ponkichi-nande.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js" onload="typeof gcCount==='function'&&gcCount()"></script>
 </head>
@@ -472,6 +486,7 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 
 <!-- ========== もっと知りたい人へ（別ページ） ========== -->
 <!-- ========== 場面ごとのページ ========== -->
+
 
 
 
@@ -587,7 +602,7 @@ function showPop(btn) {
 
 // 画面の切り替え
 let pendingTerm = null;
-const MORE = [{id:'more-kiroku', t:'記録してみよう'}, {id:'more-rekishi', t:'応用行動分析ってどこから来たの？'}, {id:'more-hoshii', t:'「ほしい」から起きる行動'}, {id:'more-chumoku', t:'「注目」から起きる行動'}, {id:'more-nigetai', t:'「逃げたい」から起きる行動'}, {id:'more-kankaku', t:'「感覚」から起きる行動'}, {id:'scene-aruku', t:'「歩きたくない！」'}, {id:'scene-kigae', t:'「この服、イヤ！」'}];
+const MORE = [{id:'more-kiroku', t:'記録してみよう'}, {id:'more-rekishi', t:'応用行動分析ってどこから来たの？'}, {id:'more-hoshii', t:'「ほしい」から起きる行動'}, {id:'more-chumoku', t:'「注目」から起きる行動'}, {id:'more-nigetai', t:'「逃げたい」から起きる行動'}, {id:'more-kankaku', t:'「感覚」から起きる行動'}, {id:'scene-aruku', t:'「歩きたくない！」'}, {id:'scene-kigae', t:'「この服、イヤ！」'}, {id:'scene-iranai', t:'「もういらない」…「食べる！」'}];
 function route() {
   const h = document.body.dataset.page || '';
   if (!h) { const o = location.hash.slice(1); if (o && o !== 'mokuji' && o !== 'erabu' && (CH.some(c => c.id === o) || o === 'yougo' || MORE.some(m => m.id === o))) { location.replace('/' + o + '/'); return; } }

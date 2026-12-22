@@ -423,6 +423,15 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .pick img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
 .pick span{padding:10px 14px 12px;word-break:auto-phrase}
 .pick .wide small{display:block;color:var(--teal);font-weight:700;font-size:14px}
+.sagasu{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-size:15px;font-weight:700;color:var(--teal);background:var(--card);border:1px solid var(--line);border-radius:999px;min-height:44px;padding:6px 16px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--teal);color:var(--bg);border-color:var(--teal)}
+.chips button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.pick a[hidden]{display:none}.sqn{margin:0 0 14px}
+.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .cta{margin:18px 0 0}#erabu{padding-top:clamp(24px,3vw,36px)}
+.hero .pkb{right:auto;left:min(560px,calc(100% - 132px));bottom:0;width:120px;height:157px}.hero .pkb img.pkw{width:120px}
+@media(max-width:760px){.hero .pkb{position:absolute;left:auto;right:8px;bottom:-16px;width:58px;height:76px;margin:0}.hero .pkb img.pkw{width:58px}}
 .pick a:hover{border-color:var(--teal)}.pick a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 @media(max-width:900px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}}@media(max-width:760px){.hero img.hi{max-width:270px}}
 </style>
@@ -706,6 +715,23 @@ $('share').addEventListener('click', async () => {
   catch (e) { $('share').textContent = link; }
   setTimeout(() => { $('share').textContent = 'この章のリンクをコピー'; }, 3000);
 });
+
+// 場面をさがす
+if ($('sq')) {
+  const norm = t => t.toLowerCase().replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 96)).replace(/[\s　「」！？!?…、。・]/g, '');
+  const items = [...document.querySelectorAll('.pick a')].map(el => ({el, keys: el.dataset.k.split(' ').map(norm), label: norm(el.querySelector('span').textContent.replace('新しいページ', ''))}));
+  const chips = [...$('sqChips').children];
+  const find = () => {
+    const raw = $('sq').value.trim(), w = norm(raw);
+    let n = 0;
+    items.forEach(x => { const hit = !w || x.label.includes(w) || x.keys.some(k => k.includes(w) || (k.length > 1 && w.includes(k))); x.el.hidden = !hit; if (hit) n++; });
+    chips.forEach(c => c.setAttribute('aria-pressed', c.textContent === raw));
+    $('sqNone').hidden = !w || n > 0;
+    $('sqNone').textContent = $('sqNone').hidden ? '' : '「' + raw + '」の場面は、まだありません。短いことばや、別のことばでも試してみてください。';
+  };
+  $('sq').addEventListener('input', find);
+  chips.forEach(c => { c.setAttribute('aria-pressed', 'false'); c.addEventListener('click', () => { $('sq').value = $('sq').value.trim() === c.textContent ? '' : c.textContent; find(); }); });
+}
 
 // サイト内検索
 const INDEX = [

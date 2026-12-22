@@ -399,6 +399,20 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .L3 .pre .nt,.L3 .tips.sc .nt{color:var(--sub);font-size:14px;margin-top:8px}
 .L3 .pre b,.L3 .tips.sc b{word-break:keep-all;overflow-wrap:anywhere;text-wrap:wrap}
 .L3 .hs{margin:-4px 0 0;color:var(--sub);font-size:15px}
+.wys{display:grid;gap:10px;margin:14px 0}
+.L3 details.wy{margin:0;padding:0;border-left:5px solid light-dark(#f2b27a,#a8683a);border-radius:12px}
+.wy summary{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 14px;cursor:pointer;list-style:none;font-weight:400;color:var(--ink);line-height:1.6}
+.wy summary::-webkit-details-marker{display:none}.wy summary::marker{content:""}.wy summary::before,.wy summary::after{content:none}
+.wy summary:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:10px}
+.wy img{width:84px;height:84px;display:block}
+.wy summary b{display:block;font-family:"Zen Maru Gothic",sans-serif;font-size:14px;color:var(--teal)}
+.wy summary small{display:block;color:var(--sub);font-size:14px;margin-top:2px}
+.L3 .wy summary .wt,.L3 .wy summary small{word-break:keep-all;line-break:strict;overflow-wrap:anywhere;text-wrap:wrap}
+.wy .op{font-size:13px;font-weight:700;color:var(--teal);background:var(--tealbg);border-radius:99px;padding:4px 10px;white-space:nowrap}
+.wy .op::after{content:"関わり方 ＋"}.wy[open] .op::after{content:"とじる"}
+.wy .bd{border-top:1px dashed var(--line);margin:0 14px;padding:12px 0 4px}
+.wy .bd ul{margin:0;padding-left:1.3em}.wy .bd li{margin:6px 0}.wy .bd a{display:inline-block;margin:8px 0 6px;font-size:15px}
+@media(max-width:480px){.wy summary{grid-template-columns:72px minmax(0,1fr)}.wy img{width:72px;height:72px}.wy .op{grid-column:2;justify-self:start}}
 .mls{display:grid;gap:10px}
 .mls .morelink{margin:0}
 /* トップ：場面からえらぶ（12/22） */

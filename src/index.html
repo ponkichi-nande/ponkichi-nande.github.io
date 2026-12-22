@@ -382,6 +382,15 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .tips .tipimg{width:96px;height:96px;border-radius:12px;grid-column:1;grid-row:1}
 .tips .n{position:absolute;left:8px;top:8px;width:28px;height:28px;font-size:14px;box-shadow:0 1px 3px rgba(0,0,0,.2)}
 .tips>div>div{grid-column:2;grid-row:1}
+/* トップ：場面からえらぶ（12/22） */
+.erabu{padding-bottom:0}
+.erabu h2,.mokh{margin:0 0 16px}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pick a{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);color:var(--ink);text-decoration:none;font-weight:700;line-height:1.5}
+.pick img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.pick span{padding:10px 14px 12px;word-break:auto-phrase}
+.pick a:hover{border-color:var(--teal)}.pick a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+@media(max-width:760px){.pick{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick span{padding:8px 10px 10px;font-size:15px}.hero img.hi{max-width:270px}}
 </style>
 <script data-goatcounter="https://ponkichi-nande.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js" onload="typeof gcCount==='function'&&gcCount()"></script>
 </head>
@@ -394,15 +403,31 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
     <div>
       <span class="who">子どもと関わるすべての大人へ</span>
       <h1>その行動、なんで？</h1>
-      <p>子どもの「困った行動」の理由を読み解く、5つのレッスン。公園で泣いてしまうぽんくんとお母さんの毎日から、行動の見方をいっしょに考えます。</p>
-      <span class="pkb" aria-hidden="true"><img class="pkw" src="pk-wave-base.webp" alt=""><img class="paw" src="pk-wave-paw.webp" alt=""></span><div class="cta"><a class="go1" href="/ch1/">第1章から読む →</a><a class="go2" href="/#mokuji">目次を見る</a></div>
+      <p>子どもの「困った行動」の理由を読み解くサイトです。無料で、登録もいりません。</p>
+      <span class="pkb" aria-hidden="true"><img class="pkw" src="pk-wave-base.webp" alt=""><img class="paw" src="pk-wave-paw.webp" alt=""></span><div class="cta"><a class="go1" href="/#erabu">気になる場面をえらぶ ↓</a><a class="go2" href="/ch1/">第1章から読む</a></div>
     </div>
     <img class="hi" src="hero-park.webp" alt="公園で、帰りたくないと泣いて座り込む男の子と、困った顔でしゃがんで声をかけるお母さんのイラスト" width="1152" height="864">
   </div>
 </header>
 
+<section class="band erabu" id="erabu">
+  <div class="wrap">
+    <h2>気になるのは、どの場面？</h2>
+    <div class="pick">
+      <a href="/ch1/"><img src="scene-omukae.webp" alt="" width="320" height="320"><span>公園から帰らない</span></a>
+      <a href="/more-hoshii/"><img src="scene-super.webp" alt="" width="320" height="320"><span>お店で「買って！」と泣く</span></a>
+      <a href="/more-nigetai/"><img src="scene-n-katazuke.webp" alt="" width="320" height="320"><span>片付けない</span></a>
+      <a href="/more-nigetai/"><img src="scene-n-hamigaki.webp" alt="" width="320" height="320"><span>歯みがき・着替えをいやがる</span></a>
+      <a href="/more-chumoku/"><img src="scene-c-imouto.webp" alt="" width="320" height="320"><span>わざと困ることをする</span></a>
+      <a href="/more-kankaku/"><img src="scene-k-kurukuru.webp" alt="" width="320" height="320"><span>指しゃぶり・くるくる回る</span></a>
+    </div>
+    <p class="howto">同じ行動でも、理由は子どもによってちがいます。迷ったら<a href="/ch3/">4つの理由の見分け方</a>へ。</p>
+  </div>
+</section>
+
 <main class="band" id="mokuji">
   <div class="wrap">
+    <h2 class="mokh">はじめから順番に読む</h2>
     <div class="tools">
       <div class="prog"><span id="progText">5章中 0章 読みました</span><span class="bar"><i id="progBar" style="width:0"></i></span></div>
       <label class="search"><span hidden>サイト内を検索</span><input id="q" type="search" placeholder="ことばで探す（例：片付け、強化）" autocomplete="off"></label>
@@ -1153,7 +1178,7 @@ let pendingTerm = null;
 const MORE = [{id:'more-kiroku', t:'記録してみよう'}, {id:'more-rekishi', t:'応用行動分析ってどこから来たの？'}, {id:'more-hoshii', t:'「ほしい」から起きる行動'}, {id:'more-chumoku', t:'「注目」から起きる行動'}, {id:'more-nigetai', t:'「逃げたい」から起きる行動'}, {id:'more-kankaku', t:'「感覚」から起きる行動'}];
 function route() {
   const h = document.body.dataset.page || '';
-  if (!h) { const o = location.hash.slice(1); if (o && o !== 'mokuji' && (CH.some(c => c.id === o) || o === 'yougo' || MORE.some(m => m.id === o))) { location.replace('/' + o + '/'); return; } }
+  if (!h) { const o = location.hash.slice(1); if (o && o !== 'mokuji' && o !== 'erabu' && (CH.some(c => c.id === o) || o === 'yougo' || MORE.some(m => m.id === o))) { location.replace('/' + o + '/'); return; } }
   const ci = CH.findIndex(c => c.id === h);
   const view = ci >= 0 ? 'v-' + h : (h === 'yougo' ? 'v-yougo' : (MORE.some(m => m.id === h) ? 'v-' + h : 'v-top'));
   for (const v of document.querySelectorAll('.view')) v.hidden = v.id !== view;
@@ -1186,7 +1211,7 @@ function route() {
     const el = $('g-' + gm[1]);
     if (el) { el.scrollIntoView({block:'center'}); el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 2000); return; }
   }
-  if (!h && location.hash === '#mokuji') { $('mokuji').scrollIntoView(); return; }
+  if (!h && (location.hash === '#mokuji' || location.hash === '#erabu')) { $(location.hash.slice(1)).scrollIntoView(); return; }
   window.scrollTo(0, 0);
 }
 // アクセス数（GoatCounter）：章ごとに数える

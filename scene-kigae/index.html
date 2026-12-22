@@ -418,7 +418,7 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 /* トップ：場面からえらぶ（12/22） */
 .erabu{padding-bottom:0}
 .erabu h2,.mokh{margin:0 0 16px}
-.pick{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.pick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .pick a{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);color:var(--ink);text-decoration:none;font-weight:700;line-height:1.5}
 .pick img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
 .pick span{padding:10px 14px 12px;word-break:auto-phrase}
@@ -502,6 +502,7 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
     </ul></div></div>
   </div></div>
 </section>
+
 
 
 
@@ -618,7 +619,7 @@ function showPop(btn) {
 
 // 画面の切り替え
 let pendingTerm = null;
-const MORE = [{id:'more-kiroku', t:'記録してみよう'}, {id:'more-rekishi', t:'応用行動分析ってどこから来たの？'}, {id:'more-hoshii', t:'「ほしい」から起きる行動'}, {id:'more-chumoku', t:'「注目」から起きる行動'}, {id:'more-nigetai', t:'「逃げたい」から起きる行動'}, {id:'more-kankaku', t:'「感覚」から起きる行動'}, {id:'scene-aruku', t:'「歩きたくない！」'}, {id:'scene-kigae', t:'「この服、イヤ！」'}, {id:'scene-iranai', t:'「もういらない」…「食べる！」'}, {id:'scene-nenai', t:'「まだ寝ない！」'}];
+const MORE = [{id:'more-kiroku', t:'記録してみよう'}, {id:'more-rekishi', t:'応用行動分析ってどこから来たの？'}, {id:'more-hoshii', t:'「ほしい」から起きる行動'}, {id:'more-chumoku', t:'「注目」から起きる行動'}, {id:'more-nigetai', t:'「逃げたい」から起きる行動'}, {id:'more-kankaku', t:'「感覚」から起きる行動'}, {id:'scene-aruku', t:'「歩きたくない！」'}, {id:'scene-kigae', t:'「この服、イヤ！」'}, {id:'scene-iranai', t:'「もういらない」…「食べる！」'}, {id:'scene-neenee', t:'「ねえねえ！ねえねえ！」'}, {id:'scene-nenai', t:'「まだ寝ない！」'}];
 function route() {
   const h = document.body.dataset.page || '';
   if (!h) { const o = location.hash.slice(1); if (o && o !== 'mokuji' && o !== 'erabu' && (CH.some(c => c.id === o) || o === 'yougo' || MORE.some(m => m.id === o))) { location.replace('/' + o + '/'); return; } }

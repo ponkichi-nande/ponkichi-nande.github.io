@@ -384,6 +384,9 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .tips .n{position:absolute;left:8px;top:8px;width:28px;height:28px;font-size:14px;box-shadow:0 1px 3px rgba(0,0,0,.2)}
 .tips>div>div{grid-column:2;grid-row:1}
 .headimg.headsm{width:min(100%,300px);height:auto}
+/* 場面ページの「理由」：言葉の途中で改行しない（改行してよい所に <wbr> を入れる） */
+.L3 .scenes.why p,.L3 .scenes.why small{word-break:keep-all;line-break:strict;overflow-wrap:anywhere;text-wrap:wrap}
+.scenes.why small{display:block;color:var(--sub);font-size:14px;margin-top:2px}
 .mls{display:grid;gap:10px}
 .mls .morelink{margin:0}
 /* トップ：場面からえらぶ（12/22） */
@@ -431,10 +434,10 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 
     <h3>どんな理由が考えられる？</h3>
     <p>同じ行動でも、理由は子どもによって、その日によってちがいます。2つ以上重なることもあります。</p>
-    <div class="scenes">
-      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p><b>ほしい</b>なくなると思うと、急にほしくなる。自分で終わりを決めたかった</p></div>
-      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p><b>注目</b>「いらない」と言うと、大人が声をかけてくれる、食べさせてくれる</p></div>
-      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p><b>逃げたい</b>食べる時間に少しあきた、座っているのがつかれた。食事から離れたい</p></div>
+    <div class="scenes why">
+      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>ほしい</b>なくなると<wbr>思うと、<wbr>急にほしくなる<small>お皿が<wbr>戻ると、<wbr>泣きやむ</small></p></div>
+      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>注目</b>声を<wbr>かけて<wbr>ほしい、<wbr>食べさせて<wbr>ほしい<small>大人が<wbr>そばに<wbr>つくと、<wbr>食べる</small></p></div>
+      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>逃げたい</b>食べるのに<wbr>あきた、<wbr>座っているのが疲れた<small>お皿が<wbr>戻っても、<wbr>すぐ席を立つ</small></p></div>
     </div>
     <p>手がかりは、<mark>「お皿が戻ったあと、食べるかどうか」</mark>です。しっかり食べるなら、まだおなかがすいていたのかもしれません。すぐまた席を立つなら、食べること以外に理由がありそうです。</p>
     <p>食べる量は、日によって大きく変わるものです。体重が増えない、食べられる物がとても少ない、飲みこみにくそうなど、気になることがあれば、小児科や健診で相談してください。</p>

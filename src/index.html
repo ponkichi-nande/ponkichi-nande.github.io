@@ -383,6 +383,9 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .tips .n{position:absolute;left:8px;top:8px;width:28px;height:28px;font-size:14px;box-shadow:0 1px 3px rgba(0,0,0,.2)}
 .tips>div>div{grid-column:2;grid-row:1}
 .headimg.headsm{width:min(100%,300px);height:auto}
+/* 場面ページの「理由」：言葉の途中で改行しない（改行してよい所に <wbr> を入れる） */
+.L3 .scenes.why p,.L3 .scenes.why small{word-break:keep-all;line-break:strict;overflow-wrap:anywhere;text-wrap:wrap}
+.scenes.why small{display:block;color:var(--sub);font-size:14px;margin-top:2px}
 .mls{display:grid;gap:10px}
 .mls .morelink{margin:0}
 /* トップ：場面からえらぶ（12/22） */
@@ -739,15 +742,14 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
       <p>駅を出て、人が少ない道まで来たので、ぽんくんを下ろしました。「ここからは歩こうね」</p>
       <p>するとぽんくんは「歩きたくない！」と泣いて、その場に座り込みました。時間はないし、腕はもう限界です。</p>
     </div>
-    <p>お母さんには「混んでいたから抱っこ、すいたから歩く」という理由があります。でも、ぽんくんには<b>急に抱っこが終わった</b>ように感じられたのかもしれません。</p>
 
     <h3>どんな理由が考えられる？</h3>
     <p>同じ「歩きたくない！」でも、理由は子どもによって、その日によってちがいます。2つ以上重なることもあります。</p>
-    <div class="scenes">
-      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p><b>ほしい</b>もっと抱っこしてほしい。抱っこにもどると、すぐ泣きやむ</p></div>
-      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p><b>注目</b>こっちを見てほしい。話しながら手をつなぐと、歩けることがある</p></div>
-      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p><b>逃げたい</b>歩くのがつかれる、行き先に行きたくない。帰り道なら歩ける日もある</p></div>
-      <div><img src="icon-sense.webp" alt="" width="300" height="300" loading="lazy"><p><b>感覚</b>くっついていると落ち着く。眠いときや不安なときに多い</p></div>
+    <div class="scenes why">
+      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>ほしい</b>もっと<wbr>抱っこして<wbr>ほしい<small>抱っこに<wbr>戻ると、<wbr>すぐ泣きやむ</small></p></div>
+      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>注目</b>こっちを<wbr>見て<wbr>ほしい<small>話しながら<wbr>手を<wbr>つなぐと、<wbr>歩けることがある</small></p></div>
+      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>逃げたい</b>歩くと<wbr>疲れる、<wbr>園に行きたくない<small>帰り道なら、<wbr>歩ける<wbr>日もある</small></p></div>
+      <div><img src="icon-sense.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>感覚</b>くっついて<wbr>いると<wbr>落ち着く<small>眠いときや、<wbr>不安な<wbr>ときに多い</small></p></div>
     </div>
     <p>手がかりは、<mark>「いつ起きるか」と「何があると落ち着くか」</mark>です。行きと帰り、眠い日と元気な日でくらべてみると、見えやすくなります。</p>
     <p>足を痛がる、歩き方がいつもとちがう、急に歩きたがらなくなった。そんなときは、くつや足を見て、気になれば小児科などに相談してください。</p>
@@ -808,10 +810,10 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 
     <h3>どんな理由が考えられる？</h3>
     <p>同じ行動でも、理由は子どもによって、その日によってちがいます。2つ以上重なることもあります。</p>
-    <div class="scenes">
-      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p><b>ほしい</b>自分で選びたい、自分で着たい。選べると、すっと着ることがある</p></div>
-      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p><b>注目</b>逃げると追いかけてもらえるのが楽しい。大人の顔を見て笑う</p></div>
-      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p><b>逃げたい</b>遊びをやめたくない、着替えがめんどう、出かけたくない</p></div>
+    <div class="scenes why">
+      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>ほしい</b>自分で<wbr>選びたい、<wbr>自分で着たい<small>選べると、<wbr>すっと<wbr>着ることがある</small></p></div>
+      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>注目</b>追いかけて<wbr>もらうのが<wbr>楽しい<small>逃げながら、<wbr>大人の顔を<wbr>見て笑う</small></p></div>
+      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>逃げたい</b>遊びを<wbr>やめたくない、<wbr>出かけたくない<small>休みの日は、<wbr>すんなり<wbr>着ることがある</small></p></div>
     </div>
     <p>手がかりは、<mark>「休みの日も同じか」と「逃げたあとに何が起きるか」</mark>です。休みの日はすんなり着るなら、服ではなく、出かけることがいやなのかもしれません。</p>
     <p>タグがちくちくする、首まわりがきついなど、着心地がいやで着られない子もいます。いつも同じ服をいやがるときは、素材やサイズも見てみてください。</p>
@@ -866,10 +868,10 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 
     <h3>どんな理由が考えられる？</h3>
     <p>同じ行動でも、理由は子どもによって、その日によってちがいます。2つ以上重なることもあります。</p>
-    <div class="scenes">
-      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p><b>ほしい</b>なくなると思うと、急にほしくなる。自分で終わりを決めたかった</p></div>
-      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p><b>注目</b>「いらない」と言うと、大人が声をかけてくれる、食べさせてくれる</p></div>
-      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p><b>逃げたい</b>食べる時間に少しあきた、座っているのがつかれた。食事から離れたい</p></div>
+    <div class="scenes why">
+      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>ほしい</b>なくなると<wbr>思うと、<wbr>急にほしくなる<small>お皿が<wbr>戻ると、<wbr>泣きやむ</small></p></div>
+      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>注目</b>声を<wbr>かけて<wbr>ほしい、<wbr>食べさせて<wbr>ほしい<small>大人が<wbr>そばに<wbr>つくと、<wbr>食べる</small></p></div>
+      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>逃げたい</b>食べるのに<wbr>あきた、<wbr>座っているのが疲れた<small>お皿が<wbr>戻っても、<wbr>すぐ席を立つ</small></p></div>
     </div>
     <p>手がかりは、<mark>「お皿が戻ったあと、食べるかどうか」</mark>です。しっかり食べるなら、まだおなかがすいていたのかもしれません。すぐまた席を立つなら、食べること以外に理由がありそうです。</p>
     <p>食べる量は、日によって大きく変わるものです。体重が増えない、食べられる物がとても少ない、飲みこみにくそうなど、気になることがあれば、小児科や健診で相談してください。</p>
@@ -924,10 +926,10 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 
     <h3>どんな理由が考えられる？</h3>
     <p>同じ行動でも、理由は子どもによって、その日によってちがいます。2つ以上重なることもあります。</p>
-    <div class="scenes">
-      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p><b>ほしい</b>取ってほしい物、やってほしいことがある。かなうと離れていく</p></div>
-      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p><b>注目</b>こっちを見てほしい。返事をすると、いったん落ち着く</p></div>
-      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p><b>逃げたい</b>ひとりで待つ時間がつまらない、長い</p></div>
+    <div class="scenes why">
+      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>ほしい</b>取って<wbr>ほしい<wbr>物や、<wbr>やって<wbr>ほしい<wbr>ことがある<small>かなうと、<wbr>離れていく</small></p></div>
+      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>注目</b>こっちを<wbr>見て<wbr>ほしい<small>返事を<wbr>すると、<wbr>いったん落ち着く</small></p></div>
+      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>逃げたい</b>ひとりで<wbr>待つ<wbr>時間が、<wbr>つまらない<small>話が<wbr>長くなるほど、<wbr>声が大きくなる</small></p></div>
     </div>
     <p>手がかりは、<mark>「返事をしたあと、何を話すか」</mark>です。用事がはっきりあるなら「ほしい」、とくに用事がなく、うれしそうに話し続けるなら「注目」かもしれません。</p>
     <p>小さい子が待てる時間は、とても短いものです。待てないのは、わがままだからとはかぎりません。</p>
@@ -982,11 +984,11 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 
     <h3>どんな理由が考えられる？</h3>
     <p>同じ行動でも、理由は子どもによって、その日によってちがいます。2つ以上重なることもあります。</p>
-    <div class="scenes">
-      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p><b>ほしい</b>まだ遊びたい。もう1冊読んでほしい</p></div>
-      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p><b>注目</b>「寝なさい！」と追いかけてもらえるのが楽しい</p></div>
-      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p><b>逃げたい</b>暗いのがこわい、ひとりになるのがいや、まだ眠くない</p></div>
-      <div><img src="icon-sense.webp" alt="" width="300" height="300" loading="lazy"><p><b>感覚</b>跳んだり走ったりする感じが楽しい</p></div>
+    <div class="scenes why">
+      <div><img src="icon-want.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>ほしい</b>まだ<wbr>遊びたい、<wbr>もう1冊<wbr>読んで<wbr>ほしい<small>「あと1冊」が<wbr>かなうと、<wbr>落ち着く</small></p></div>
+      <div><img src="icon-attention.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>注目</b>追いかけて<wbr>もらうのが<wbr>楽しい<small>「寝なさい！」と<wbr>言うほど、<wbr>笑って<wbr>走る</small></p></div>
+      <div><img src="icon-escape.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>逃げたい</b>暗いのが<wbr>こわい、<wbr>まだ眠くない<small>明かりが<wbr>少し<wbr>あると、<wbr>落ち着く</small></p></div>
+      <div><img src="icon-sense.webp" alt="" width="300" height="300" loading="lazy"><p data-bx="1"><b>感覚</b>跳んだり<wbr>走ったりする<wbr>感じが<wbr>楽しい<small>声を<wbr>かけなくても、<wbr>ひとりで続ける</small></p></div>
     </div>
     <p>手がかりは、<mark>「声をかけると増えるか」と「電気が少しついていると落ち着くか」</mark>です。声をかけるほど笑って走るなら「注目」、明かりがあると落ち着くなら、暗さがいやなのかもしれません。</p>
     <p>昼寝が長い日や、起きた時間がおそい日は、まだ眠くないだけのこともあります。いびきがひどい、夜に何度も起きるなど、眠りで気になることが続くときは、小児科で相談してください。</p>

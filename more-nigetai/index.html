@@ -384,6 +384,9 @@ p,li,summary,.say,.opts button,#nextTitle{word-break:auto-phrase;text-wrap:prett
 .tips .n{position:absolute;left:8px;top:8px;width:28px;height:28px;font-size:14px;box-shadow:0 1px 3px rgba(0,0,0,.2)}
 .tips>div>div{grid-column:2;grid-row:1}
 .headimg.headsm{width:min(100%,300px);height:auto}
+/* 場面ページの「理由」：言葉の途中で改行しない（改行してよい所に <wbr> を入れる） */
+.L3 .scenes.why p,.L3 .scenes.why small{word-break:keep-all;line-break:strict;overflow-wrap:anywhere;text-wrap:wrap}
+.scenes.why small{display:block;color:var(--sub);font-size:14px;margin-top:2px}
 .mls{display:grid;gap:10px}
 .mls .morelink{margin:0}
 /* トップ：場面からえらぶ（12/22） */
